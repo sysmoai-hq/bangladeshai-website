@@ -3,7 +3,7 @@ import { getAllPosts, getPostBySlug } from '@/lib/content'
 import ResearchPostClient from './ResearchPostClient'
 import { notFound } from 'next/navigation'
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://bangladeshai.org'
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.bangladeshai.org'
 
 const ALL_PAPERS: Record<string, { title: string; category: string; date: string; readTime: string; excerpt: string }> = {
   'ai-readiness': {

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Free AI Policy Downloads | BangladeshAI.org',
     description: 'Free download: AI Readiness Brief 2026, Executive Brief EN+BN, Cost of Inaction Memo. CC BY 4.0 licence. Cite freely.',
-    url: 'https://bangladeshai.org/resources',
+    url: 'https://www.bangladeshai.org/resources',
     siteName: 'BangladeshAI.org',
     images: [{ url: `/api/og?title=${encodeURIComponent('Free AI Policy Downloads')}` }],
   },

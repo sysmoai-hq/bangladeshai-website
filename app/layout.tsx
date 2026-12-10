@@ -28,7 +28,7 @@ const notoBengali = Noto_Sans_Bengali({
   display: 'swap',
 })
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://bangladeshai.org'
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.bangladeshai.org'
 
 export const metadata: Metadata = {
   title: 'Bangladesh AI — Independent AI Policy Research | BangladeshAI.org',

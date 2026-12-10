@@ -3,7 +3,7 @@ import { getAllPosts, getPostBySlug } from '@/lib/content'
 import BlogPostClient from './BlogPostClient'
 import { notFound } from 'next/navigation'
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://bangladeshai.org'
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.bangladeshai.org'
 
 const fallbackContent = `This is a placeholder article. Full content coming soon.
 

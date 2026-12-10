@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const origin = 'https://bangladeshai.org';
+const origin = 'https://www.bangladeshai.org';
 const out = path.resolve(process.argv[2] || 'out');
 const expected = ['index.html','research/index.html','blog/index.html','about/index.html','mission/index.html','contact/index.html','robots.txt','sitemap.xml','favicon.svg'];
 

@@ -6,7 +6,7 @@ interface SEOProps {
   type?: 'website' | 'article'
 }
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://bangladeshai.org'
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.bangladeshai.org'
 const defaultImage = `${siteUrl}/og-image.png`
 
 export default function SEO({

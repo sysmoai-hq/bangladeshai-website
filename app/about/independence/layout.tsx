@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Independence Statement | BangladeshAI.org',
     description: 'No government funding. No commercial sponsorship. No political affiliation. Four non-negotiable independence principles for Bangladesh AI research.',
-    url: 'https://bangladeshai.org/about/independence',
+    url: 'https://www.bangladeshai.org/about/independence',
     siteName: 'BangladeshAI.org',
     images: [{ url: `/api/og?title=${encodeURIComponent('Independence Statement')}` }],
   },

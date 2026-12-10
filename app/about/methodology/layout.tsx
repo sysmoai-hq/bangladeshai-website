@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Research Methodology | BangladeshAI.org',
     description: 'How BangladeshAI.org classifies claims: Conservative (verified fact), Moderate (analysis), Planning Hypothesis (projection). Primary sources listed.',
-    url: 'https://bangladeshai.org/about/methodology',
+    url: 'https://www.bangladeshai.org/about/methodology',
     siteName: 'BangladeshAI.org',
     images: [{ url: `/api/og?title=${encodeURIComponent('Research Methodology')}` }],
   },
