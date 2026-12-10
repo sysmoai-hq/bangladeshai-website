@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Contact BangladeshAI.org | Research Enquiries',
     description: 'Three pathways: Institutional partners, development partners (UNDP/World Bank), and media. Direct contact: emon@emonhossain.pro',
-    url: 'https://bangladeshai.org/contact',
+    url: 'https://www.bangladeshai.org/contact',
     siteName: 'BangladeshAI.org',
     images: [{ url: `/api/og?title=${encodeURIComponent('Contact BangladeshAI.org')}` }],
   },

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'AI for Bangladesh Government — Ministry Guide 2026 | BangladeshAI.org',
     description: "Evidence-based AI guidance for Bangladesh's 20 ministries. Procurement rules, policy framework, pilot ROI, and anti-corruption AI overview.",
-    url: 'https://bangladeshai.org/for-government',
+    url: 'https://www.bangladeshai.org/for-government',
     siteName: 'BangladeshAI.org',
     images: [{ url: `/api/og?title=${encodeURIComponent('AI for Bangladesh Government — Ministry Guide 2026')}` }],
   },

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Bangladesh AI Briefing — Free Weekly Newsletter',
     description: 'The independent weekly newsletter on AI policy in Bangladesh. Read by government officials, researchers, and citizens. Bilingual — English and Bangla.',
-    url: 'https://bangladeshai.org/newsletter',
+    url: 'https://www.bangladeshai.org/newsletter',
     siteName: 'BangladeshAI.org',
     images: [{ url: `/api/og?title=${encodeURIComponent('Bangladesh AI Briefing — Free Weekly Newsletter')}` }],
   },

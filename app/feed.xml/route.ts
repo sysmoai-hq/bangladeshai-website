@@ -4,7 +4,7 @@ import { NextResponse } from 'next/server'
 // Next.js 15 static export requires a fixed render mode for route handlers.
 export const dynamic = 'force-static'
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://bangladeshai.org'
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.bangladeshai.org'
 
 const FALLBACK_POSTS = [
   { slug: 'ai-bangla-language-guide', title: 'How to Use AI Entirely in Bangla — No English Required', date: '2026-03-27', excerpt: 'A practical guide to using modern AI tools in Bangla — no English required.', category: 'Education', author: 'Emon Hossain' },

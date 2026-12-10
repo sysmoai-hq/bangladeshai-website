@@ -6,7 +6,7 @@ interface ShareButtonsProps {
 }
 
 export default function ShareButtons({ title, path }: ShareButtonsProps) {
-  const url = `https://bangladeshai.org${path}`
+  const url = `https://www.bangladeshai.org${path}`
 
   return (
     <div className="flex flex-wrap gap-3 items-center mt-8 pt-8 border-t border-border-color">

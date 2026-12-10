@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'AI Policy FAQ — Bangladesh | BangladeshAI.org',
     description: "12 common questions about AI and BangladeshAI.org answered. What is Bangladesh's AI readiness score? Can AI work in Bangla? Is this government?",
-    url: 'https://bangladeshai.org/faq',
+    url: 'https://www.bangladeshai.org/faq',
     siteName: 'BangladeshAI.org',
     images: [{ url: `/api/og?title=${encodeURIComponent('AI Policy FAQ — Bangladesh')}` }],
   },
