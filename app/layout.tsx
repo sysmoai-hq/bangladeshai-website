@@ -39,6 +39,9 @@ export const metadata: Metadata = {
     icon: '/favicon.svg',
   },
   alternates: {
+    // Resolved against each route's own path, so every page gets a
+    // self-referencing canonical unless it sets its own.
+    canonical: './',
     types: {
       'application/rss+xml': `${siteUrl}/feed.xml`,
     },
