@@ -275,20 +275,12 @@ export default function Home() {
             {h.newsletterTitle}
           </h2>
           <p className={`text-green-100/80 mb-6 ${language === 'bn' ? 'font-bangla' : ''}`}>{h.newsletterSubtitle}</p>
-          <form className="flex flex-col sm:flex-row gap-3" onSubmit={(e) => e.preventDefault()}>
-            <input
-              type="email"
-              placeholder={h.newsletterPlaceholder}
-              className="flex-1 px-4 py-3 rounded-lg text-text-primary text-sm focus:outline-none focus:ring-2 focus:ring-white bg-white"
-              aria-label="Email address"
-            />
-            <button
-              type="submit"
-              className="bg-primary-navy text-white px-6 py-3 rounded-lg font-semibold text-sm hover:bg-bg-dark transition-colors whitespace-nowrap"
-            >
-              {h.newsletterCta}
-            </button>
-          </form>
+          <Link
+            href="/newsletter/"
+            className="inline-block bg-white text-bd-green px-6 py-3 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity"
+          >
+            {h.newsletterCta}
+          </Link>
         </div>
       </section>
     </>

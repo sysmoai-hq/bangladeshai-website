@@ -178,6 +178,14 @@ export default function RealityCheckClient() {
             <a href="https://oxfordinsights.com/ai-readiness/ai-readiness-index/" target="_blank" rel="noopener noreferrer" className="text-blue-300 hover:underline">Oxford Insights GGAI 2024</a>
           </p>
 
+          {/* Newer edition notice: the framework changed in 2025, so the scores are not a trend */}
+          <p className={`text-sm text-amber-200 max-w-2xl mx-auto mt-3 mb-8 ${isBn ? 'font-bangla' : ''}`}>
+            {bn(
+              'A newer edition exists. Oxford Insights 2026 gives Bangladesh 42.47/100, rank 91 of 196. The method was redesigned in 2025, so that figure cannot be read as a fall from 47.12. The analysis below uses the 2024 edition.',
+              'নতুন সংস্করণ প্রকাশিত হয়েছে। অক্সফোর্ড ইনসাইটস ২০২৬ সূচকে বাংলাদেশের স্কোর ৪২.৪৭/১০০, ১৯৬ দেশের মধ্যে ৯১তম। ২০২৫ সালে মাপার পদ্ধতি বদলেছে, তাই একে ৪৭.১২ থেকে পতন বলা যায় না। নিচের বিশ্লেষণ ২০২৪ সংস্করণের।'
+            )}
+          </p>
+
           {/* Big Score */}
           <div className="inline-flex flex-col items-center bg-white/5 border border-white/10 rounded-2xl px-12 py-8">
             <div className="text-7xl md:text-8xl font-extrabold text-white leading-none">
@@ -188,7 +196,7 @@ export default function RealityCheckClient() {
               {bn('AI Readiness Score', 'AI প্রস্তুতি স্কোর')}
             </div>
             <div className={`text-xs text-green-200/50 mt-1 ${isBn ? 'font-bangla' : ''}`}>
-              {bn('Rank 80 of 188 countries', '১৮৮ দেশের মধ্যে ৮০তম')}
+              {bn('Rank 80 of 188 countries (2024 edition)', '১৮৮ দেশের মধ্যে ৮০তম (২০২৪ সংস্করণ)')}
             </div>
           </div>
         </div>
@@ -476,19 +484,19 @@ export default function RealityCheckClient() {
             {bn('7-Year National Target', '৭ বছরের জাতীয় লক্ষ্য')}
           </div>
           <h2 className={`text-2xl md:text-3xl font-extrabold text-white mb-4 ${isBn ? 'font-bangla' : ''}`}>
-            {bn('Reach 65+ by 2033 — India-Level Today', '২০৩৩ সালের মধ্যে ৬৫+ স্কোর — আজকের ভারতের স্তর')}
+            {bn('Reach 65+ by 2033 — Above India in 2024', '২০৩৩ সালের মধ্যে ৬৫+ স্কোর — ২০২৪-এর ভারতের ওপরে')}
           </h2>
           <p className={`text-green-100/70 max-w-2xl mx-auto mb-8 text-sm ${isBn ? 'font-bangla' : ''}`}>
             {bn(
-              'India is at 62.81 today. Bangladesh needs to close an 18-point gap in 7 years. That requires sustained policy action, private investment, and public education — simultaneously.',
-              'ভারত আজ ৬২.৮১ স্কোরে আছে। বাংলাদেশকে ৭ বছরে ১৮ পয়েন্টের ব্যবধান কমাতে হবে। এর জন্য দরকার টেকসই নীতি পদক্ষেপ, বেসরকারি বিনিয়োগ এবং জনশিক্ষা — একই সাথে।'
+              'India scored 62.81 in the 2024 index. Bangladesh needs to close an 18-point gap in 7 years. That requires sustained policy action, private investment, and public education — simultaneously.',
+              '২০২৪ সূচকে ভারতের স্কোর ৬২.৮১। বাংলাদেশকে ৭ বছরে ১৮ পয়েন্টের ব্যবধান কমাতে হবে। এর জন্য দরকার টেকসই নীতি পদক্ষেপ, বেসরকারি বিনিয়োগ এবং জনশিক্ষা — একই সাথে।'
             )}
           </p>
 
           {/* Progress tracker */}
           <div className="grid grid-cols-3 gap-4 max-w-sm mx-auto mb-8">
             {[
-              { year: '2026', score: '47.12', label: bn('Today', 'আজ') },
+              { year: '2024', score: '47.12', label: bn('2024 index', '২০২৪ সূচক') },
               { year: '2029', score: '55+', label: bn('Midpoint', 'মধ্যবিন্দু') },
               { year: '2033', score: '65+', label: bn('Target', 'লক্ষ্য') },
             ].map((m) => (

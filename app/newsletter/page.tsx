@@ -80,7 +80,7 @@ export default function NewsletterPage() {
       <section className="bg-primary-navy text-white py-20 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-block px-4 py-1 bg-bd-green/20 border border-bd-green/40 rounded-full text-bd-green text-xs font-semibold uppercase tracking-wider mb-6">
-            {b('Weekly · Free · Bilingual', 'সাপ্তাহিক · বিনামূল্যে · দ্বিভাষিক')}
+            {b('Planned · Free · Bilingual', 'পরিকল্পিত · বিনামূল্যে · দ্বিভাষিক')}
           </div>
           <h1 className={`text-4xl md:text-5xl font-extrabold mb-6 ${font}`}>
             {b('Bangladesh AI Briefing', 'বাংলাদেশ AI ব্রিফিং')}

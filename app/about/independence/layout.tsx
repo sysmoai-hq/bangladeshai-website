@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     description: 'No government funding. No commercial sponsorship. No political affiliation. Four non-negotiable independence principles for Bangladesh AI research.',
     url: 'https://www.bangladeshai.org/about/independence',
     siteName: 'BangladeshAI.org',
-    images: [{ url: `/api/og?title=${encodeURIComponent('Independence Statement')}` }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630 }],
   },
   twitter: { card: 'summary_large_image' },
 }
