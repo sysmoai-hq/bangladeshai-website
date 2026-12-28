@@ -116,7 +116,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: data.excerpt,
       images: [ogUrl],
     },
-    alternates: { canonical: `${siteUrl}/blog/${slug}/` },
+    alternates: {
+      canonical: `${siteUrl}/blog/${slug}/`,
+      ...(getPostBySlug('blog', slug, 'bn') && {
+        languages: { en: `${siteUrl}/blog/${slug}/`, bn: `${siteUrl}/bn/blog/${slug}/` },
+      }),
+    },
   }
 }
 
@@ -177,7 +182,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
-      <BlogPostClient post={data} />
+      <BlogPostClient post={data} otherLangHref={getPostBySlug('blog', slug, 'bn') ? `/bn/blog/${slug}/` : undefined} />
     </>
   )
 }

@@ -25,3 +25,15 @@ test('preserves safe https links and escapes quotes in attributes', () => {
   assert.match(h, /&amp;/);
   assert.match(h, /&quot;/);
 });
+
+test('renders a pipe table as a real table with escaped cells', () => {
+  const html = renderSafeMarkdown('Intro\n\n| Country | Score |\n|---|---|\n| **Bangladesh** | 42.47 |\n| <script> | 1 |\n\nAfter');
+  assert.match(html, /<th scope="col"[^>]*>Country<\/th>/);
+  assert.match(html, /<td[^>]*><strong>Bangladesh<\/strong><\/td><td[^>]*>42\.47<\/td>/);
+  assert.match(html, /&lt;script&gt;/);
+  assert.doesNotMatch(html, /<p[^>]*><div|\|/);
+  assert.match(html, /<p[^>]*>After<\/p>/);
+});
+test('leaves a line that only contains pipes in text alone', () => {
+  assert.match(renderSafeMarkdown('a | b'), /<p[^>]*>a \| b<\/p>/);
+});

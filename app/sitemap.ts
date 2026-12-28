@@ -8,10 +8,10 @@ export const dynamic = 'force-static'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Publish only real, canonical URLs. Locale toggle is client-side;
-  // /en/* and /bn/* do not have independently localized server-rendered pages.
+  // The only server-rendered Bangla pages are /bn/blog/ and the articles under it.
   const staticRoutes = [
     '', '/about', '/about/emon-hossain', '/about/independence',
-    '/about/methodology', '/blog', '/contact', '/faq', '/for-citizens',
+    '/about/methodology', '/blog', '/bn/blog', '/contact', '/faq', '/for-citizens',
     '/for-government', '/for-partners', '/for-students', '/glossary',
     '/mission', '/newsletter', '/press', '/reality-check', '/research',
     '/resources', '/roadmap', '/why-now'
@@ -31,5 +31,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: type === 'research' ? 0.8 : 0.6,
     }))
   );
-  return [...staticItems, ...datedItems];
+  const banglaItems = getAllPosts('blog', 'bn').map((item) => ({
+    url: `${siteUrl}/bn/blog/${item.slug}/`,
+    lastModified: Number.isNaN(Date.parse(item.date)) ? now : new Date(item.date),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }));
+  return [...staticItems, ...datedItems, ...banglaItems];
 }

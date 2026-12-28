@@ -1,6 +1,7 @@
 import Link from 'next/link'
 
 const posts = [
+  { slug: 'bangladesh-ai-readiness-2026', title: 'Bangladesh in the 2026 AI Readiness Index', category: 'Policy', date: '2026-12-29', readTime: '4 min read', desc: 'Oxford Insights 2026: 42.47 out of 100, rank 91 of 196. Strong online services, weak follow-through.' },
   { slug: 'bangladesh-ai-readiness-47', title: 'Bangladesh AI Readiness: 47.12 out of 100', category: 'Policy', date: '2026-03-22', readTime: '8 min read', desc: 'Oxford Insights 2024 ranked Bangladesh 80th of 188 countries. What the score means and what must change.' },
   { slug: 'why-ai-is-not-magic', title: 'Why AI is Not Magic', category: 'Opinion', date: '2026-03-20', readTime: '6 min read', desc: 'AI is a force multiplier. Bangladesh 65M youth are the real asset.' },
   { slug: 'ai-bangla-language-guide', title: 'AI in Bangla: A Complete Guide', category: 'AI Explained', date: '2026-03-27', readTime: '7 min read', desc: 'Step-by-step guide to using AI in Bangla. No English required.' },
@@ -25,7 +26,10 @@ export default function BlogPage() {
   return (
     <main className="max-w-6xl mx-auto px-4 py-16">
       <h1 className="text-4xl font-bold text-text-primary mb-4">Blog and Analysis</h1>
-      <p className="text-lg text-text-secondary mb-12">Independent analysis on AI policy, technology, and society in Bangladesh.</p>
+      <p className="text-lg text-text-secondary mb-4">Independent analysis on AI policy, technology, and society in Bangladesh.</p>
+      <p className="mb-12">
+        <Link href="/bn/blog/" lang="bn" className="text-primary-blue hover:underline font-bangla">বাংলায় পড়ুন</Link>
+      </p>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {posts.map((post) => (
           <Link
