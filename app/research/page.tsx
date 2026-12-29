@@ -30,6 +30,9 @@ export default function ResearchPage() {
     <main className="max-w-6xl mx-auto px-4 py-16">
       <h1 className="text-4xl font-bold text-text-primary mb-4">Research Hub</h1>
       <p className="text-lg text-text-secondary mb-4">Explore 10 research briefs and working drafts. Website access does not imply peer review, journal publication, DOI registration, or endorsement.</p>
+      <p className="mb-6">
+        <Link href="/bn/research/" lang="bn" className="text-primary-blue hover:underline font-bangla">বাংলায় পড়ুন</Link>
+      </p>
       <aside role="note" className="rounded-lg border border-amber-300 bg-amber-50 text-amber-950 p-4 text-sm leading-relaxed mb-10">
         <strong>Research evidence notice:</strong> These materials are working research and policy analysis. Their datasets, citations and publication statuses are being verified. Any projections are proposals, not measured outcomes; no government or institutional affiliation is implied.
       </aside>
