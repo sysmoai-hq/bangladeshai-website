@@ -233,8 +233,7 @@ export default function EmonHossainPage() {
             </a>
           </div>
           <div className="flex justify-center gap-4 mt-6">
-            <a href="https://linkedin.com/in/emonhossain" target="_blank" rel="noopener noreferrer" className="text-blue-300 hover:text-white text-sm transition-colors">LinkedIn</a>
-            <a href="https://twitter.com/emonhossain" target="_blank" rel="noopener noreferrer" className="text-blue-300 hover:text-white text-sm transition-colors">Twitter/X</a>
+            <a href="https://www.linkedin.com/in/emonhossainpro/" target="_blank" rel="noopener noreferrer" className="text-blue-300 hover:text-white text-sm transition-colors">LinkedIn</a>
             <a href="https://github.com/sysmoai" target="_blank" rel="noopener noreferrer" className="text-blue-300 hover:text-white text-sm transition-colors">GitHub</a>
           </div>
           <div className="mt-8">

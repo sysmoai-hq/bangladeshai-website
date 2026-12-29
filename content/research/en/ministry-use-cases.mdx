@@ -20,7 +20,7 @@ author: "Emon Hossain"
 
 Bangladesh's 20 key ministries operate across domains that are among the highest-value targets for AI-assisted transformation globally. This report maps specific, implementable AI use cases to each ministry, assessing current data availability, technical prerequisites, estimated cost ranges, and measurable outcome targets.
 
-Key finding: **14 of 20 ministries have sufficient existing data to begin AI pilots within 12 months** at modest investment. The remaining 6 require 12–24 months of data infrastructure work before meaningful AI deployment.
+Our reading, from public information only: **about 14 of the 20 ministries already collect enough data to consider an AI pilot within 12 months.** The other 6 need 12–24 months of data work first. No ministry has reviewed or confirmed this assessment.
 
 ---
 
@@ -32,7 +32,7 @@ Each ministry assessment includes:
 - **Primary use case** (the single highest-value AI application)
 - **Secondary use cases** (2–3 additional opportunities)
 - **Technical prerequisites** (what must be built first)
-- **Success metric** (a measurable, verifiable outcome within 3 years)
+- **Success metric** (a proposed, measurable target; every target here is BangladeshAI.org's own proposal, not a government commitment)
 
 ---
 
@@ -51,31 +51,31 @@ Each ministry assessment includes:
 - Expenditure pattern analysis to identify underspending ministries
 
 **Technical Prerequisites:** IBAS++ API access, structured export pipelines.
-**Success Metric:** Reduce annual revenue forecast error from ~12% to under 5% by 2028.
+**Success Metric:** Cut the gap between the revenue target and actual collection, measured each year from published budget data.
 
 ---
 
 ### 2. National Board of Revenue (NBR)
 
 **AI Opportunity Tier:** HIGH
-**Current Data Assets:** Tax returns (25M+ filers), customs declarations, VAT records, import/export manifests.
+**Current Data Assets:** Tax returns (13.1 million registered taxpayers, 4.9 million returns filed for tax year 2025-26), customs declarations, VAT records, import/export manifests.
 
-**Primary Use Case:** AI-powered tax compliance risk scoring — identify high-risk filers for audit prioritisation. Similar systems have increased tax revenue 15–25% in Vietnam and Rwanda.
+**Primary Use Case:** AI-powered tax compliance risk scoring — identify high-risk filers for audit prioritisation.
 
 **Secondary Use Cases:**
-- Customs document verification to reduce clearance time from 4 days to under 12 hours
+- Customs document verification to shorten clearance time
 - Transfer pricing detection for multinational entities
 - VAT refund fraud detection
 
 **Technical Prerequisites:** Unified taxpayer identifier linking income tax, VAT, and customs records.
-**Success Metric:** Increase tax-to-GDP ratio from 7.9% toward 12% target by 2030 through compliance improvement.
+**Success Metric:** Raise the tax-to-GDP ratio from 6.78% (provisional, FY2025-26; 6.70% the year before) through better compliance.
 
 ---
 
 ### 3. Ministry of Agriculture (MoA)
 
 **AI Opportunity Tier:** HIGH
-**Current Data Assets:** DAE crop monitoring records (district-level), BMET soil databases, BBS agricultural census, BARC research data.
+**Current Data Assets:** DAE crop monitoring records (district-level), SRDI soil databases, BBS agricultural census, BARC research data.
 
 **Primary Use Case:** Predictive crop yield modelling using satellite imagery + weather data + soil type to forecast district-level yields 8 weeks in advance, enabling targeted subsidy and procurement decisions.
 
@@ -85,14 +85,14 @@ Each ministry assessment includes:
 - Market price prediction to guide farmer planting decisions
 
 **Technical Prerequisites:** Integration of satellite imagery API (Sentinel-2, available free from ESA), soil database digitisation.
-**Success Metric:** Reduce post-harvest losses from 30% to under 18% by 2029 through improved logistics and early warning.
+**Success Metric:** Measure post-harvest losses for the main crops first, then set a reduction target.
 
 ---
 
 ### 4. Ministry of Health and Family Welfare (MoHFW)
 
 **AI Opportunity Tier:** HIGH
-**Current Data Assets:** DHIS2 health management information system, disease surveillance data, DGDA drug registration records, community clinic records (18,000+ facilities).
+**Current Data Assets:** DHIS2 health management information system, disease surveillance data, DGDA drug registration records, community clinic records (14,467 clinics in August 2025).
 
 **Primary Use Case:** Disease outbreak early warning using syndromic surveillance data — detect dengue, cholera, and respiratory illness clusters 2–3 weeks before formal notification.
 
@@ -101,15 +101,15 @@ Each ministry assessment includes:
 - Automated screening support for tuberculosis and diabetic retinopathy at community clinics
 - Maternal mortality risk prediction for targeted home visit prioritisation
 
-**Technical Prerequisites:** DHIS2 data quality improvement; community clinic connectivity (currently 60% offline).
-**Success Metric:** Reduce time-to-detection for disease outbreaks from 21 days to under 7 days by 2028.
+**Technical Prerequisites:** DHIS2 data quality improvement; community clinic connectivity.
+**Success Metric:** Shorten the time from the first cluster of cases to an official alert, measured against a baseline taken before the pilot.
 
 ---
 
 ### 5. Ministry of Education (MoE) & Ministry of Primary and Mass Education (MoPME)
 
 **AI Opportunity Tier:** HIGH
-**Current Data Assets:** BANBEIS school census (140,000+ institutions), student enrolment and dropout data, SSC/HSC examination results.
+**Current Data Assets:** BANBEIS education census (19,211 secondary schools with 8.6 million students in 2025), student enrolment and dropout data, SSC/HSC examination results.
 
 **Primary Use Case:** Student dropout prediction model using attendance, exam performance, and household indicators — enable targeted interventions before dropout occurs.
 
@@ -119,24 +119,24 @@ Each ministry assessment includes:
 - Infrastructure need prioritisation for school construction and repair budgets
 
 **Technical Prerequisites:** Unique student identifier system (currently fragmented); teacher data integration.
-**Success Metric:** Reduce secondary school dropout rate from 37% to under 25% by 2030 using AI-targeted interventions.
+**Success Metric:** Raise upper-secondary completion from 43.9% (MICS 2025) by reaching at-risk students earlier.
 
 ---
 
 ### 6. Ministry of Disaster Management and Relief (MoDMR)
 
 **AI Opportunity Tier:** HIGH
-**Current Data Assets:** BDRCS disaster records, flood gauging station data (BMD), cyclone track data (historical 60+ years), damage assessment records.
+**Current Data Assets:** BDRCS disaster records, flood gauging station data (Flood Forecasting and Warning Centre, BWDB), cyclone track data (historical 60+ years), damage assessment records.
 
-**Primary Use Case:** Flood inundation prediction at union level using upstream water levels, rainfall, and topographic data — providing 72-hour advance warning with evacuation route recommendations.
+**Primary Use Case:** Flood inundation prediction at union level using upstream water levels, rainfall, and topographic data — turning the existing river forecasts into local warnings with evacuation route recommendations.
 
 **Secondary Use Cases:**
 - Post-disaster damage assessment using satellite imagery change detection
 - Relief distribution optimisation matching supply locations to affected population density
 - Climate risk scoring for infrastructure investment decisions
 
-**Technical Prerequisites:** BMD data API (partially available), union-level population geocoding.
-**Success Metric:** Increase average flood warning lead time from 24 hours to 72 hours for 80% of major events by 2027.
+**Technical Prerequisites:** access to FFWC and Bangladesh Meteorological Department data, union-level population geocoding.
+**Success Metric:** River forecasts already look 3–5 days ahead, and up to 10 days as probabilities. The target should be local accuracy: how many union-level warnings were right, and how many people received them in time.
 
 ---
 
@@ -153,7 +153,7 @@ Each ministry assessment includes:
 - Dispute prediction to prioritise khatian verification before escalation
 
 **Technical Prerequisites:** Complete digitisation of pre-2000 paper records (ongoing under Digital Land Management project).
-**Success Metric:** Reduce land dispute backlog in district courts by 30% through AI-assisted pre-filing verification by 2029.
+**Success Metric:** Fewer disputed mutations in the pilot upazilas than in comparable upazilas.
 
 ---
 
@@ -170,15 +170,15 @@ Each ministry assessment includes:
 - Missing person photo matching using face recognition (with privacy safeguards)
 
 **Technical Prerequisites:** National crime database standardisation; strong legal framework for biometric data use.
-**Success Metric:** Reduce average FIR processing time from 72 hours to 24 hours using AI document automation by 2028.
-**Note:** Biometric applications require National Biometric Privacy Act before deployment.
+**Success Metric:** Shorter FIR processing time in pilot stations, measured against a baseline.
+**Note:** Biometric applications should wait for a biometric privacy law.
 
 ---
 
 ### 9. Ministry of Communications & Bangladesh Road Transport Authority (BRTA)
 
 **AI Opportunity Tier:** MEDIUM
-**Current Data Assets:** Vehicle registration records (6M+), driving licence database, road accident data, toll collection records.
+**Current Data Assets:** Vehicle registration records, driving licence database, road accident data, toll collection records.
 
 **Primary Use Case:** Vehicle inspection prioritisation — risk-score vehicles for mandatory inspection based on age, registration history, and accident involvement.
 
@@ -195,7 +195,7 @@ Each ministry assessment includes:
 ### 10. Ministry of Expatriates' Welfare and Overseas Employment (MoEWOE)
 
 **AI Opportunity Tier:** MEDIUM
-**Current Data Assets:** BMET overseas worker records (1M+ active), employer records, salary and dispute data, remittance flows by corridor.
+**Current Data Assets:** BMET overseas worker records (1.13 million workers left for jobs abroad in 2025), employer records, salary and dispute data, remittance flows by corridor.
 
 **Primary Use Case:** Worker vulnerability prediction — identify workers at risk of exploitation using job type, destination country, recruiter history, and wage patterns.
 
@@ -247,14 +247,14 @@ Each ministry assessment includes:
 **AI Opportunity Tier:** MEDIUM
 **Current Data Assets:** Fish production statistics, aquaculture licensing records, livestock census, disease outbreak records.
 
-**Primary Use Case:** Aquaculture disease early warning using water quality sensors + historical outbreak patterns in shrimp farming (Bangladesh's $800M shrimp export sector).
+**Primary Use Case:** Aquaculture disease early warning using water quality sensors + historical outbreak patterns in shrimp farming (shrimp exports were about $285 million in FY2025-26, down from a peak near $550 million in FY2013-14).
 
 **Secondary Use Cases:**
 - Fishing vessel monitoring using satellite AIS data for illegal fishing detection
 - Feed optimisation models for poultry farms
 - Fish market price prediction for supply chain planning
 
-**Success Metric:** Reduce shrimp disease-related losses (estimated $120M/year) by 40% using early detection by 2029.
+**Success Metric:** Lower disease losses on pilot farms than on comparable farms. A national loss figure should be established first.
 
 ---
 
@@ -286,8 +286,8 @@ Each ministry assessment includes:
 - Electricity theft detection through consumption pattern analysis
 - Solar potential mapping for rooftop PV installation targeting
 
-**Technical Prerequisites:** Smart meter rollout acceleration (currently <5% penetration).
-**Success Metric:** Reduce system losses from 11% to under 8% using AI-assisted theft detection and grid optimisation by 2029.
+**Technical Prerequisites:** Smart meter rollout.
+**Success Metric:** Reduce system losses from 10.13% (FY2024-25) toward 8% using theft detection and grid optimisation.
 
 ---
 
@@ -303,7 +303,7 @@ Each ministry assessment includes:
 - Budget allocation efficiency analysis
 - Regional development gap mapping
 
-**Success Metric:** Reduce ADP implementation rate shortfall (currently 20–30% annually) to under 10% through AI-prioritised interventions by 2029.
+**Success Metric:** Narrow the ADP shortfall. Implementation was 67.52% in FY2025-26, 68.18% in FY2024-25 and 80.63% in FY2023-24.
 
 ---
 
@@ -335,7 +335,7 @@ Each ministry assessment includes:
 - Researcher collaboration network analysis to reduce duplication
 - STEM talent pipeline forecasting
 
-**Success Metric:** Increase commercially applied research outputs from 12 per year to 50 per year by 2030.
+**Success Metric:** More research outputs that reach commercial use, counted from a published baseline.
 
 ---
 
@@ -351,7 +351,7 @@ Each ministry assessment includes:
 - Startup failure prediction for targeted intervention
 - AI innovation ecosystem maturity benchmarking
 
-**Success Metric:** Increase ICT export revenue from $1.4B to $5B by 2031 with AI-assisted market targeting.
+**Success Metric:** Grow ICT service exports from $724.6 million (FY2024-25). The earlier national target of $5 billion by 2025 was missed by a wide margin, so a new target should be realistic.
 
 ---
 
@@ -367,7 +367,7 @@ Each ministry assessment includes:
 - Female labour force participation modelling for targeted employment programs
 - Nutrition gap identification for targeted supplementation programs
 
-**Success Metric:** Reduce child marriage prevalence in highest-risk upazilas by 25% using AI-targeted interventions by 2030.
+**Success Metric:** Lower child marriage in the highest-risk upazilas. Nationally, 47.2% of women aged 20–24 were married before 18 (MICS 2025).
 
 ---
 
@@ -403,12 +403,14 @@ Cross-ministry governance body with legal authority to approve, monitor, and shu
 | P3 | All others | Phase 2 sector pilots | 24–36 months | $15M total |
 
 **Total P1+P2 budget estimate:** ~$13M over 24 months
-**Projected revenue/savings impact:** $150–400M over 5 years (conservative)
+**Note:** the budgets are BangladeshAI.org's own estimate, not independently checked. We do not publish a savings forecast, because no pilot data exists yet.
 
 ---
 
 ## Conclusion
 
-Bangladesh does not need to choose between ministries. A phased, shared-infrastructure approach allows simultaneous progress across all 20 sectors. The critical first step is establishing the National Data Exchange Layer and shared compute infrastructure — without which every ministry must solve the same technical problems independently at 20× the cost.
+Bangladesh does not need to choose between ministries. A phased, shared-infrastructure approach allows simultaneous progress across all 20 sectors. The critical first step is establishing the National Data Exchange Layer and shared compute infrastructure — without which every ministry must solve the same technical problems independently.
 
-*This report is updated quarterly. Ministry-specific deep-dives available upon request for government stakeholders.*
+*Corrections and comments: research@bangladeshai.org*
+
+*Facts checked on 29 December 2026: [tax ratio](https://thefinancialexpress.com.bd/economy/tax-gdp-ratio-edges-up-despite-weak-economic-activity), [taxpayers](https://thefinancialexpress.com.bd/trade/tax-registrations-reach-131m-but-only-49m-file-returns), [community clinics](https://thefinancialexpress.com.bd/national/516-more-community-clinics-to-be-built-5080-facilities-set-for-repairs-relocation), [secondary schools](https://en.prothomalo.com/youth/education/f8t5oc4rxz), [school completion](https://www.thedailystar.net/opinion/editorial/news/stop-rise-secondary-school-dropout-4038976), [flood forecasts](https://wmo.int/node/25420), [overseas workers](https://thefinancialexpress.com.bd/national/bangladeshs-overseas-labour-migration-up-12pc-in-2025-rmmru), [shrimp exports](https://thefinancialexpress.com.bd/trade/bangladesh-eyes-higher-shrimp-exports-through-modern-farming), [system losses](https://en.bonikbarta.com/business/VHAYuUEXT8WdTiiq), [development spending](https://thefinancialexpress.com.bd/trade/adp-implementation-falls-to-five-year-low-in-fy26-imed), [ICT exports](https://www.tbsnews.net/economy/5b-ict-export-target-missed-huge-margin-heres-why-1281591), [child marriage](https://www.dhakatribune.com/bangladesh/428419/why-bangladesh-is-losing-ground-against-child).*

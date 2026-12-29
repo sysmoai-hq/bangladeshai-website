@@ -35,15 +35,13 @@ This paper has two purposes:
 **The risk:** Generative AI makes it trivially cheap to produce realistic fake videos (deepfakes), AI-generated disinformation at scale, and targeted political messaging that can be personalised to millions of voters simultaneously.
 
 **Why especially dangerous for Bangladesh:**
-- Social media penetration is high (40M+ Facebook users); content spreads rapidly
-- Bangla deepfake detection tools barely exist
+- Social media reach is high (68.3 million social media identities and a Facebook advertising reach of 64.1 million in October 2026); content spreads rapidly
+- We found no widely available deepfake detection tool built for Bangla
 - Bangladesh has a history of politically charged rumour cycles that cause violence
 - Institutional verification infrastructure (fact-checking, media literacy) is limited
 
-**Real examples already occurring:**
-- Deepfake audio recordings attributed to political figures have circulated in Bangladesh
-- AI-generated images of political events spread during 2024 political unrest
-- WhatsApp misinformation chains with AI-generated content
+**A reported example:**
+- Before the January 2024 election, the Financial Times reported AI-generated news clips and deepfake videos aimed at voters in Bangladesh, as relayed by the Dhaka Tribune
 
 **Required responses:**
 - Bangla deepfake detection tools (open-source; funded by BAIRI)
@@ -51,7 +49,9 @@ This paper has two purposes:
 - Platform liability for AI disinformation (BTRC regulation)
 - AI media literacy in school curriculum
 
-**Red line:** AI-generated political advertisements, fake videos of public figures, and AI-automated disinformation operations must be criminalised.
+**What the law does now:** An amendment to the cyber security law, passed on 30 June 2026, aims at faster removal of harmful and defamatory AI-generated content from social media. It also lets the telecom regulator block content and ask platforms for user data, so it needs independent oversight.
+
+**Red line:** Undisclosed AI-generated political advertisements, fake videos of public figures, and AI-automated disinformation operations must be criminalised.
 
 ---
 
@@ -60,16 +60,15 @@ This paper has two purposes:
 **The risk:** AI-powered facial recognition and biometric surveillance systems are cheap, effective, and increasingly being deployed by governments — including Bangladesh — without adequate legal frameworks.
 
 **Bangladesh context:**
-- National Biometric Database (Smart NID) — 110M+ citizens registered
+- National identity data is held at a very large scale; the voter list alone had 128.3 million people in May 2026
 - CCTV expansion in Dhaka, Chittagong
-- Bangladesh has used phone surveillance with limited judicial oversight
-- Smart NID data has been reportedly sold on the dark web (2021 data breach)
+- In July 2023 a government website exposed the personal data of about 50 million citizens, as reported by TechCrunch. The site belonged to the birth and death registration office
 
 **The harm pathway:** Biometric surveillance without legal safeguards enables:
 - Political surveillance of opposition, journalists, civil society
 - Mass tracking of religious minorities and protesters
 - "Function creep" — data collected for one purpose used for another
-- Discriminatory enforcement (AI facial recognition has significantly higher error rates for dark-skinned faces)
+- Discriminatory enforcement (facial recognition can make more errors for some groups than for others)
 
 **Required safeguards (non-negotiable):**
 - No real-time biometric surveillance in public spaces without judicial warrant
@@ -87,19 +86,17 @@ This paper has two purposes:
 **The risk:** AI credit scoring and financial decision systems trained on limited or biased data can exclude large segments of Bangladesh's population from financial services — particularly rural women, day labourers, and informal sector workers.
 
 **Bangladesh context:**
-- Mobile financial services (bKash, Nagad) have reached 50M+ previously unbanked users
+- Mobile financial services such as bKash and Nagad now reach many people who never had a bank account
 - Banks are increasingly exploring AI credit scoring
-- Most AI credit models are trained on formal employment and formal credit history — irrelevant for 60%+ of Bangladeshi workers
-- Women have lower formal financial history even when creditworthy
+- Credit models usually rely on formal employment and credit history, but 84% of employed people in Bangladesh work informally (Labour Force Survey 2024)
+- Women often have less formal financial history even when creditworthy
 
 **The harm pathway:**
-An AI that scores based on formal employment and fixed address will systematically deny credit to:
+An AI that scores based on formal employment and fixed address could systematically deny credit to:
 - Rural smallholder farmers (income is seasonal and informal)
 - Women working in home-based industries
 - Day labourers with irregular income
 - Rickshaw pullers, domestic workers, small vendors
-
-This is not hypothetical — early AI credit scoring in India showed these exact bias patterns.
 
 **Required responses:**
 - Mandatory bias audits for AI credit systems (Bangladesh Bank requirement)
@@ -116,15 +113,15 @@ This is not hypothetical — early AI credit scoring in India showed these exact
 **The risk:** AI-driven automation in Bangladesh's key employment sectors (RMG, BPO, agriculture) could displace millions of workers faster than they can retrain or find alternative employment — without Bangladesh having adequate social protection.
 
 **Why this risk is acute for Bangladesh:**
-- 4.2M RMG workers are in highly automatable roles
-- Bangladesh has no unemployment insurance (only limited severance for formal workers)
-- Social protection (allowances) covers only 15% of population
+- Garments employ about 4 million people. The Centre for Policy Dialogue estimated in July 2026 that automation could remove about 1.22 million garment jobs by 2041
+- Bangladesh has no broad unemployment insurance
+- Social protection reaches only part of the population
 - Skills gap between current worker skills and AI-economy jobs is significant
 
-**Interaction with other risks:** Labour displacement intersects with gender (women are 85% of RMG workers), regional inequality (Dhaka-centred reskilling opportunities), and political stability (unemployed youth + automation frustration = social instability).
+**Interaction with other risks:** Labour displacement intersects with gender (women are between 53% and 65% of garment workers, depending on the source), regional inequality (Dhaka-centred reskilling opportunities), and political stability (unemployed youth + automation frustration = social instability).
 
 **Required responses (pre-emptive):**
-- National AI Reskilling Fund (Tk 1,000 crore) before major automation
+- A national AI reskilling fund before major automation (we suggest Tk 1,000 crore as a starting point for discussion)
 - Unemployment insurance pilots for formal sector workers
 - Automation tax on companies replacing >10% of workforce with AI (revenue to reskilling fund)
 - Monitoring obligation: companies deploying automation must report to MoLE 2 years in advance
@@ -157,21 +154,20 @@ This is not hypothetical — early AI credit scoring in India showed these exact
 
 ### Risk 6: Data Colonialism
 
-**The risk:** Bangladesh's citizens' data — health records, financial transactions, agricultural patterns, communications — is being extracted by foreign AI companies and used to train AI systems that are then sold back to Bangladesh at premium prices, while Bangladesh builds no domestic AI capability.
+**The risk:** Data about people in Bangladesh, such as health records, transactions, farm patterns and messages, can be used to train foreign AI systems that are then sold back to Bangladesh, while little capability grows at home.
 
-**This is happening now:**
-- Major global AI companies are actively building Bangla language datasets from Bangladesh internet usage
-- Bangladeshi citizens' ChatGPT queries (including sensitive questions about health, law, finance) train OpenAI models
-- Agricultural sensor data from Bangladesh-deployed IoT systems flows to foreign company servers
-- Health data from NGO programs operating in Bangladesh has been used in global AI training without adequate consent
+**How it can happen:**
+- Global models learn from public web text, Bangla included
+- Consumer ChatGPT conversations are used to train OpenAI's models by default, unless the user opts out. Business and API data are not used by default. Many users do not know about the setting
+- Farm, health and other project data may be stored on servers abroad under terms that people in the project never see
 
 **Why this matters:**
-- Bangladesh's most valuable data asset — information about 170M people — generates no value for Bangladesh
+- Bangladesh's most valuable data asset — information about its people — generates no value for Bangladesh
 - Foreign AI built on Bangladesh data can enter Bangladesh market and capture value without creating local capability
 - Bangladesh has no negotiating leverage once its data is incorporated into foreign models
 
 **Required responses:**
-- Data Sovereignty Act: Bangla citizens' personal data may not be used for AI training without explicit consent and benefit-sharing agreement
+- Rules under the Personal Data Protection Act 2026: personal data may not be used for AI training without explicit consent and benefit-sharing agreement
 - AI companies operating in Bangladesh must process citizen data within Bangladesh (or approved jurisdictions)
 - Data Benefit Trust: revenues from licensed data use are returned to Bangladesh AI development fund
 
@@ -185,8 +181,6 @@ This is not hypothetical — early AI credit scoring in India showed these exact
 
 **The failure mode:**
 Bangladesh deploys AI for land record management, and corrupt officials manipulate AI training data or parameters to produce biased outputs that favour clients willing to pay. The AI provides a veneer of objectivity while serving the same corrupt purposes as the manual system it replaced.
-
-**This is not theoretical:** AI procurement tools in some countries have been deliberately configured with non-neutral parameters. AI credit scoring systems have been deliberately trained on data that produces discriminatory-but-profitable outputs.
 
 **Bangladesh context:** A government AI system that is not independently audited, whose parameters can be adjusted by politically connected officials, and whose outputs are not transparent to affected citizens is potentially worse than the manual system it replaces — it combines the speed and scale of automation with the opacity of a black box.
 
@@ -205,7 +199,7 @@ Bangladesh deploys AI for land record management, and corrupt officials manipula
 **The risk:** AI amplifies the advantages of those who control it. Without deliberate democratisation, Bangladesh's AI transformation could widen the gap between Dhaka's educated elite and the rest of the country.
 
 **The concentration pathways:**
-- AI benefits available only in English exclude 100M+ Bangla-only citizens
+- AI benefits available only in English exclude people who read only Bangla
 - AI tools accessible only with smartphones exclude rural and elderly populations
 - AI investment concentrated in Dhaka tech sector deepens regional inequality
 - AI used by large companies to outcompete small businesses (AI-driven price undercutting, logistics optimisation) eliminates SME livelihoods
@@ -287,3 +281,5 @@ The non-negotiables in this paper are called non-negotiable because the harms fr
 Bangladesh can build the AI future it deserves. Doing so requires knowing what it will not accept.
 
 *Policy submissions: research@bangladeshai.org | Cite as: BangladeshAI.org Risk Management Paper, October 2025*
+
+*Facts checked on 29 December 2026: [social media use](https://datareportal.com/reports/digital-2027-bangladesh), [deepfakes before the 2024 election](https://www.dhakatribune.com/bangladesh/election/333961/report-bangladesh-grapples-with-ai-driven), [June 2026 cyber law amendment](https://www.dhakatribune.com/bangladesh/parliament/414016/cyber-security-amendment-bill-2026-passes-in), [voter list](https://unb.com.bd/category/Bangladesh/number-of-voters-in-bangladesh-reaches-1283-crore/185911), [2023 data leak](https://techcrunch.com/2023/07/10/bangladesh-government-takes-down-exposed-citizens-data), [informal work](https://thefinancialexpress.com.bd/home/bd-jobless-rate-hits-3-yr-high-at-366pc-in-2024), [garment jobs at risk](https://www.dhakatribune.com/business/415285/cpd-1.2m-rmg-jobs-at-risk-due-to-automation-by), [women in garment work, 53%](https://www.thedailystar.net/business/news/female-workforce-garment-industry-slips-53-3771696), [women in garment work, other sources](https://en.bonikbarta.com/business/7wfPJmJOwfhitf9b), [OpenAI data use](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance), [data protection Act](https://securiti.ai/bangladesh-personal-data-protection-act-overview/). The risk ranking and the proposed rules are BangladeshAI.org's own judgement.*

@@ -60,7 +60,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@bangladeshai',
     images: [`${siteUrl}/opengraph-image`],
   },
 }
@@ -73,10 +72,7 @@ const organizationJsonLd = {
   logo: `${siteUrl}/favicon.svg`,
   description:
     "Bangladesh's independent AI policy research platform. Oxford Insights 2024 AI readiness score: 47.12/100.",
-  sameAs: [
-    'https://twitter.com/bangladeshai',
-    'https://linkedin.com/company/bangladeshai',
-  ],
+  sameAs: ['https://github.com/bangladeshai'],
   contactPoint: {
     '@type': 'ContactPoint',
     email: 'research@bangladeshai.org',

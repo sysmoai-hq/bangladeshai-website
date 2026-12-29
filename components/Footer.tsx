@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { Twitter, Linkedin, Github } from 'lucide-react'
+import { Github } from 'lucide-react'
 import { useLanguage } from '@/lib/language-context'
 import BangladeshAIIcon from '@/components/BangladeshAIIcon'
 
@@ -80,24 +80,6 @@ export default function Footer() {
               <li><Link href="/resources" className="hover:text-white transition-colors">{b('Downloads', 'ডাউনলোড')}</Link></li>
             </ul>
             <div className={`space-y-2 text-sm text-gray-300 ${font}`}>
-              <a
-                href="https://x.com/bangladeshai"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:text-white transition-colors"
-              >
-                <Twitter size={15} className="flex-shrink-0" />
-                Twitter / X
-              </a>
-              <a
-                href="https://linkedin.com/company/bangladeshai"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:text-white transition-colors"
-              >
-                <Linkedin size={15} className="flex-shrink-0" />
-                LinkedIn
-              </a>
               <a
                 href="https://github.com/bangladeshai"
                 target="_blank"
