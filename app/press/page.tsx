@@ -186,13 +186,13 @@ export default function PressPage() {
             <div className="flex items-center gap-4 bg-bg-light p-4 rounded-xl border border-border-color">
               <span className="text-2xl font-extrabold text-primary-blue/20 flex-shrink-0">04</span>
               <p className={`text-text-primary text-sm font-medium ${font}`}>
-                {b('"The $40-80M foreign AI subscription drain: why Bangladesh is funding its own disadvantage"', '"$৪০-৮০ মিলিয়ন বিদেশি AI সাবস্ক্রিপশন ড্রেন: কেন বাংলাদেশ নিজের অসুবিধা অর্থায়ন করছে"')}
+                {b('"Foreign AI subscriptions: what does Bangladesh spend, and what does it get?"', '"বিদেশি AI সাবস্ক্রিপশন: বাংলাদেশ কত খরচ করে, আর কী পায়?"')}
               </p>
             </div>
             <div className="flex items-center gap-4 bg-bg-light p-4 rounded-xl border border-border-color">
               <span className="text-2xl font-extrabold text-primary-blue/20 flex-shrink-0">05</span>
               <p className={`text-text-primary text-sm font-medium ${font}`}>
-                {b('"Smart Bangladesh 2041 vs. reality: how far is Bangladesh from its own vision?"', '"স্মার্ট বাংলাদেশ ২০৪১ বনাম বাস্তবতা: বাংলাদেশ নিজের দৃষ্টিভঙ্গি থেকে কতটা দূরে?"')}
+                {b('"Bangladesh\'s draft AI policy vs. reality: what is still missing?"', '"বাংলাদেশের খসড়া AI নীতি বনাম বাস্তবতা: এখনো কী বাকি?"')}
               </p>
             </div>
           </div>

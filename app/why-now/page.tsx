@@ -6,10 +6,10 @@ import { useLanguage } from '@/lib/language-context'
 import ShareButtons from '@/components/ShareButtons'
 
 const countryGapData = [
+  { country: 'Indonesia', countryBn: 'ইন্দোনেশিয়া', score: 65.85, gap: 18.73, color: 'bg-bd-green' },
   { country: 'India', countryBn: 'ভারত', score: 62.81, gap: 15.69, color: 'bg-yellow-400' },
   { country: 'Vietnam', countryBn: 'ভিয়েতনাম', score: 61.42, gap: 14.30, color: 'bg-orange-400' },
-  { country: 'Rwanda', countryBn: 'রুয়ান্ডা', score: 57.07, gap: 9.95, color: 'bg-primary-blue' },
-  { country: 'Indonesia', countryBn: 'ইন্দোনেশিয়া', score: 55.96, gap: 8.84, color: 'bg-bd-green' },
+  { country: 'Rwanda', countryBn: 'রুয়ান্ডা', score: 51.25, gap: 4.13, color: 'bg-primary-blue' },
   { country: 'Bangladesh', countryBn: 'বাংলাদেশ', score: 47.12, gap: 0, color: 'bg-bd-red', isSelf: true },
 ]
 
@@ -30,14 +30,14 @@ const urgencyPoints = [
   {
     icon: DollarSign,
     stat: '$40–80M',
-    statUnit: 'annual outflow',
+    statUnit: 'a year, our rough estimate',
     en: {
       title: 'The Foreign Subscription Drain',
-      desc: 'Bangladesh\'s businesses, universities, and government agencies collectively spend an estimated $40–80M annually on foreign AI subscriptions: ChatGPT Plus, Claude Pro, Midjourney, Copilot, and dozens of others. This money leaves Bangladesh and funds the AI gap further. Building domestic AI capacity is not idealism — it is import substitution.',
+      desc: 'Bangladesh\'s businesses, universities, and government agencies may spend $40–80M a year on foreign AI subscriptions. This is BangladeshAI.org\'s own rough estimate; no official figure is published. This money leaves Bangladesh and funds the AI gap further. Building domestic AI capacity is not idealism — it is import substitution.',
     },
     bn: {
       title: 'বিদেশি সাবস্ক্রিপশন ড্রেন',
-      desc: 'বাংলাদেশের ব্যবসা, বিশ্ববিদ্যালয় এবং সরকারি সংস্থাগুলি সম্মিলিতভাবে বিদেশি AI সাবস্ক্রিপশনে বার্ষিক আনুমানিক $৪০-৮০ মিলিয়ন ব্যয় করে। এই অর্থ বাংলাদেশ ছেড়ে চলে যায়। দেশীয় AI সক্ষমতা তৈরি করা আদর্শবাদ নয় — এটি আমদানি প্রতিস্থাপন।',
+      desc: 'বাংলাদেশের ব্যবসা, বিশ্ববিদ্যালয় এবং সরকারি সংস্থাগুলি বিদেশি AI সাবস্ক্রিপশনে বছরে $৪০-৮০ মিলিয়ন ব্যয় করতে পারে। এটি BangladeshAI.org-এর নিজস্ব মোটা দাগের অনুমান, সরকারি কোনো হিসাব প্রকাশিত নেই। এই অর্থ বাংলাদেশ ছেড়ে চলে যায়। দেশীয় AI সক্ষমতা তৈরি করা আদর্শবাদ নয় — এটি আমদানি প্রতিস্থাপন।',
     },
   },
   {

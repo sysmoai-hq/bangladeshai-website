@@ -19,8 +19,8 @@ const whatYouGet = [
   },
   {
     icon: Shield,
-    en: { title: 'Policy Watch', desc: 'Tracking Bangladesh\'s AI Policy V2.0, Data Protection Ordinance amendments, Smart Bangladesh 2041 updates, and parliamentary discussions on digital governance.' },
-    bn: { title: 'নীতি পর্যবেক্ষণ', desc: 'বাংলাদেশের AI নীতি V2.0, ডেটা সুরক্ষা অধ্যাদেশ সংশোধনী, স্মার্ট বাংলাদেশ ২০৪১ আপডেট এবং ডিজিটাল গভর্ন্যান্সে সংসদীয় আলোচনা ট্র্যাক করা।' },
+    en: { title: 'Policy Watch', desc: 'Tracking Bangladesh\'s AI Policy V2.0, the Personal Data Protection Act 2026, and parliamentary discussions on digital governance.' },
+    bn: { title: 'নীতি পর্যবেক্ষণ', desc: 'বাংলাদেশের AI নীতি V2.0, ব্যক্তিগত তথ্য সুরক্ষা আইন ২০২৬ এবং ডিজিটাল গভর্ন্যান্সে সংসদীয় আলোচনা ট্র্যাক করা।' },
   },
   {
     icon: Clock,

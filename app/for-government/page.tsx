@@ -105,10 +105,10 @@ export default function ForGovernmentPage() {
       <section className="bg-bg-surface py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <h2 className={`text-2xl font-bold text-text-primary mb-3 text-center ${font}`}>
-            {b('Smart Bangladesh 2041: Five AI Pillars', 'স্মার্ট বাংলাদেশ ২০৪১: পাঁচটি AI স্তম্ভ')}
+            {b('Where AI Can Help: Five Areas of Government', 'AI কোথায় কাজে লাগতে পারে: সরকারের পাঁচটি ক্ষেত্র')}
           </h2>
           <p className={`text-text-secondary text-center mb-10 max-w-2xl mx-auto text-sm ${font}`}>
-            {b('Bangladesh\'s Smart Bangladesh Vision 2041 requires AI to be embedded in all five pillars of national development.', 'বাংলাদেশের স্মার্ট বাংলাদেশ ভিশন ২০৪১-এর জন্য জাতীয় উন্নয়নের পাঁচটি স্তম্ভে AI সংযুক্ত করতে হবে।')}
+            {b('A starting map for ministries. The National AI Policy 2026-2030 is still a draft.', 'মন্ত্রণালয়গুলোর জন্য শুরু করার একটি মানচিত্র। জাতীয় AI নীতি ২০২৬-২০৩০ এখনো খসড়া।')}
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             {smartBangladeshPillars.map((pillar, i) => {
@@ -245,8 +245,8 @@ export default function ForGovernmentPage() {
           </h2>
           <p className={`text-text-secondary text-sm leading-relaxed mb-6 ${font}`}>
             {b(
-              'Bangladesh currently spends an estimated $40-80 million annually on foreign AI subscriptions: ChatGPT, Midjourney, GitHub Copilot, and dozens of enterprise AI tools. This money leaves Bangladesh and widens the AI capability gap.',
-              'বাংলাদেশ বর্তমানে বিদেশী AI সাবস্ক্রিপশনে বার্ষিক আনুমানিক $৪০-৮০ মিলিয়ন ব্যয় করে: ChatGPT, Midjourney, GitHub Copilot এবং ডজনখানেক এন্টারপ্রাইজ AI টুল। এই অর্থ বাংলাদেশ ছেড়ে যায় এবং AI সক্ষমতার ব্যবধান বাড়ায়।'
+              'By our own rough estimate, Bangladesh spends $40-80 million a year on foreign AI subscriptions. No official figure is published. This money leaves Bangladesh and widens the AI capability gap.',
+              'আমাদের নিজস্ব মোটা দাগের অনুমানে বাংলাদেশ বিদেশী AI সাবস্ক্রিপশনে বছরে $৪০-৮০ মিলিয়ন ব্যয় করে। সরকারি কোনো হিসাব প্রকাশিত নেই। এই অর্থ বাংলাদেশ ছেড়ে যায় এবং AI সক্ষমতার ব্যবধান বাড়ায়।'
             )}
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">

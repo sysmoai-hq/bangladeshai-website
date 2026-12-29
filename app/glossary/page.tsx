@@ -51,7 +51,7 @@ const glossaryTerms = [
   {
     term: 'AI Literacy',
     bangla: 'এআই সাক্ষরতা',
-    definition: 'The ability to understand, use, and critically evaluate AI technologies. A key priority for Bangladesh\'s 65M young workforce.',
+    definition: 'The ability to understand, use, and critically evaluate AI technologies. A key priority for Bangladesh\'s young workforce.',
   },
   {
     term: 'Digital Public Infrastructure',

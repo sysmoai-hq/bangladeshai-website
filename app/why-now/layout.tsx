@@ -2,10 +2,10 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Why Bangladesh Must Act on AI Now | BangladeshAI.org',
-  description: "Every year of delay widens Bangladesh's AI gap. $40-80M annual outflow, 3-5 year brain drain window, and the cost of missing the second tech wave.",
+  description: "Every year of delay widens Bangladesh's AI gap. Talent, skills and public services are where waiting costs most.",
   openGraph: {
     title: 'Why Bangladesh Must Act on AI Now | BangladeshAI.org',
-    description: "Every year of delay widens Bangladesh's AI gap. $40-80M annual outflow, 3-5 year brain drain window, and the cost of missing the second tech wave.",
+    description: "Every year of delay widens Bangladesh's AI gap. Talent, skills and public services are where waiting costs most.",
     url: 'https://www.bangladeshai.org/why-now',
     siteName: 'BangladeshAI.org',
     images: [{ url: '/opengraph-image', width: 1200, height: 630 }],

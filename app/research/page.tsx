@@ -8,8 +8,8 @@ const papers = [
   { slug: 'policy-regulation', title: 'AI Policy and Regulatory Framework', category: 'Policy', readTime: '16 min read', desc: 'AI Policy V2.0, Data Protection Ordinance, and 3 additional ordinances needed.' },
   { slug: 'national-strategy', title: 'National AI Strategy 12 Pillars', category: 'Strategy', readTime: '22 min read', desc: '7-year strategy with funded mandates and measurable KPIs.' },
   { slug: 'anti-corruption', title: 'Anti-Corruption AI 4-Layer Framework', category: 'Governance', readTime: '19 min read', desc: 'AI to detect corruption in procurement, land registry, tax, social protection.' },
-  { slug: 'bangla-nlp', title: 'Bangla AI and Sovereign NLP Stack', category: 'Technology', readTime: '17 min read', desc: 'Bangla LLM, OCR, STT, TTS. BLP-2025: 69 NLP papers, 8 at ACL 2025.' },
-  { slug: 'workforce-education', title: 'Workforce and Education AI Reskilling', category: 'Education', readTime: '14 min read', desc: 'Four-track reskilling for 65M young workforce. KOICA 96M program analysis.' },
+  { slug: 'bangla-nlp', title: 'Bangla AI and Sovereign NLP Stack', category: 'Technology', readTime: '17 min read', desc: 'Bangla LLM, OCR, speech-to-text, text-to-speech and dialects.' },
+  { slug: 'workforce-education', title: 'Workforce and Education AI Reskilling', category: 'Education', readTime: '14 min read', desc: 'Four-track reskilling model for the young workforce.' },
   { slug: 'risk-management', title: 'Risk Management and Non-Negotiables', category: 'Risk', readTime: '16 min read', desc: '10 AI failure modes. 17 KPIs for national monitoring. Non-negotiable safeguards.' },
 ]
 
