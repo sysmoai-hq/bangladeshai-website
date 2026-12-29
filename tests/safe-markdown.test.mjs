@@ -37,3 +37,10 @@ test('renders a pipe table as a real table with escaped cells', () => {
 test('leaves a line that only contains pipes in text alone', () => {
   assert.match(renderSafeMarkdown('a | b'), /<p[^>]*>a \| b<\/p>/);
 });
+
+test('renders quote lines and dividers instead of raw markers', () => {
+  const html = renderSafeMarkdown('**Ask:**\n> Write a <b>CV</b>\n\n---\n\nAfter');
+  assert.match(html, /<blockquote[^>]*>Write a &lt;b&gt;CV&lt;\/b&gt;<\/blockquote>/);
+  assert.match(html, /<hr [^>]*\/>/);
+  assert.doesNotMatch(html, /---|<p[^>]*><(?:hr|blockquote)/);
+});
