@@ -134,7 +134,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: data.excerpt,
       images: [ogUrl],
     },
-    alternates: { canonical: `${siteUrl}/research/${slug}/` },
+    alternates: {
+      canonical: `${siteUrl}/research/${slug}/`,
+      ...(getPostBySlug('research', slug, 'bn') && {
+        languages: { en: `${siteUrl}/research/${slug}/`, bn: `${siteUrl}/bn/research/${slug}/` },
+      }),
+    },
   }
 }
 
@@ -195,7 +200,7 @@ export default async function ResearchPostPage({ params }: { params: Promise<{ s
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
-      <ResearchPostClient post={data} />
+      <ResearchPostClient post={data} otherLangHref={getPostBySlug('research', slug, 'bn') ? `/bn/research/${slug}/` : undefined} />
     </>
   )
 }

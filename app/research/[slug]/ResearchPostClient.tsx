@@ -6,20 +6,44 @@ import { useLanguage } from '@/lib/language-context'
 import type { Post } from '@/lib/content'
 import { renderSafeMarkdown } from '@/lib/safe-markdown.mjs'
 
-export default function ResearchPostClient({ post }: { post: Post }) {
-  const { t, language } = useLanguage()
+type Props = {
+  post: Post
+  /** Language of the paper itself. Set on /bn/ pages; elsewhere the site toggle only changes the font. */
+  articleLang?: 'en' | 'bn'
+  /** Address of the same paper in the other language, when one exists. */
+  otherLangHref?: string
+}
+
+const BN_CATEGORY: Record<string, string> = {
+  readiness: 'প্রস্তুতি',
+  economics: 'অর্থনীতি',
+  global: 'বৈশ্বিক',
+}
+
+export default function ResearchPostClient({ post, articleLang, otherLangHref }: Props) {
+  const { language: siteLanguage } = useLanguage()
+  const language = articleLang ?? siteLanguage
+  const isBnPaper = articleLang === 'bn'
+  const researchHref = isBnPaper ? '/bn/research/' : '/research/'
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen" lang={articleLang}>
       <section className="bg-primary-navy text-white py-14 px-4">
         <div className="max-w-3xl mx-auto">
-          <Link href="/research" className="inline-flex items-center gap-2 text-blue-300 hover:text-white text-sm mb-6 transition-colors">
-            <ArrowLeft size={16} /> Back to Research
-          </Link>
+          <div className="flex items-center justify-between mb-6">
+            <Link href={researchHref} className="inline-flex items-center gap-2 text-blue-300 hover:text-white text-sm transition-colors">
+              <ArrowLeft size={16} /> {isBnPaper ? 'সব গবেষণা' : 'Back to Research'}
+            </Link>
+            {otherLangHref && (
+              <Link href={otherLangHref} className="text-blue-300 hover:text-white text-sm underline" lang={isBnPaper ? 'en' : 'bn'}>
+                {isBnPaper ? 'Read in English' : 'বাংলায় পড়ুন'}
+              </Link>
+            )}
+          </div>
           <div className="flex flex-wrap items-center gap-2 mb-4">
-            <span className="text-xs font-semibold bg-bd-green px-3 py-1 rounded-full">{post.category}</span>
+            <span className="text-xs font-semibold bg-bd-green px-3 py-1 rounded-full">{isBnPaper ? BN_CATEGORY[post.category] ?? post.category : post.category}</span>
             <span className="text-blue-400 text-sm">{post.date}</span>
-            <span className="text-blue-400 text-sm">· {post.readTime} min read</span>
+            <span className="text-blue-400 text-sm">· {post.readTime} {isBnPaper ? 'মিনিটের লেখা' : 'min read'}</span>
           </div>
           <h1 className={`text-3xl md:text-4xl font-extrabold leading-tight ${language === 'bn' ? 'font-bangla' : ''}`}>
             {post.title}
@@ -30,7 +54,9 @@ export default function ResearchPostClient({ post }: { post: Post }) {
             </p>
           )}
           <p role="note" className="mt-5 rounded-lg border border-amber-400/40 bg-amber-900/20 px-4 py-3 text-sm text-amber-100">
-            Working research draft. Sources and claims require independent validation; this page is not evidence of peer review, DOI or journal publication.
+            {isBnPaper
+              ? 'এটি চলমান গবেষণা খসড়া। এর উৎস ও দাবি স্বাধীনভাবে যাচাই করা দরকার। এই পাতা পিয়ার রিভিউ, DOI বা জার্নালে প্রকাশের প্রমাণ নয়।'
+              : 'Working research draft. Sources and claims require independent validation; this page is not evidence of peer review, DOI or journal publication.'}
           </p>
           <div className="flex items-center gap-4 mt-6">
             <div className="flex items-center gap-3">
@@ -59,11 +85,11 @@ export default function ResearchPostClient({ post }: { post: Post }) {
           />
 
           <div className="mt-12 pt-8 border-t border-border-color flex flex-wrap gap-4">
-            <Link href="/research" className="inline-flex items-center gap-2 text-primary-blue font-semibold hover:underline">
-              <ArrowLeft size={16} /> All Research
+            <Link href={researchHref} className="inline-flex items-center gap-2 text-primary-blue font-semibold hover:underline">
+              <ArrowLeft size={16} /> {isBnPaper ? 'সব গবেষণা' : 'All Research'}
             </Link>
             <Link href="/contact" className="text-text-secondary hover:text-text-primary transition-colors text-sm">
-              Cite this paper →
+              {isBnPaper ? 'লেখাটি উদ্ধৃত করতে যোগাযোগ করুন →' : 'Cite this paper →'}
             </Link>
           </div>
         </div>

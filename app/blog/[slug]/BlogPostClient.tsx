@@ -6,21 +6,39 @@ import { useLanguage } from '@/lib/language-context'
 import type { Post } from '@/lib/content'
 import { renderSafeMarkdown } from '@/lib/safe-markdown.mjs'
 
-export default function BlogPostClient({ post }: { post: Post }) {
-  const { language } = useLanguage()
+type Props = {
+  post: Post
+  /** Language of the article itself. Set on /bn/ pages; elsewhere the site toggle only changes the font. */
+  articleLang?: 'en' | 'bn'
+  /** Address of the same article in the other language, when one exists. */
+  otherLangHref?: string
+}
+
+export default function BlogPostClient({ post, articleLang, otherLangHref }: Props) {
+  const { language: siteLanguage } = useLanguage()
+  const language = articleLang ?? siteLanguage
+  const isBnArticle = articleLang === 'bn'
+  const blogHref = isBnArticle ? '/bn/blog/' : '/blog/'
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen" lang={articleLang}>
       {/* Hero */}
       <section className="bg-primary-navy text-white py-14 px-4">
         <div className="max-w-3xl mx-auto">
-          <Link href="/blog" className="inline-flex items-center gap-2 text-blue-300 hover:text-white text-sm mb-6 transition-colors">
-            <ArrowLeft size={16} /> Back to Blog
-          </Link>
+          <div className="flex items-center justify-between mb-6">
+            <Link href={blogHref} className="inline-flex items-center gap-2 text-blue-300 hover:text-white text-sm transition-colors">
+              <ArrowLeft size={16} /> {isBnArticle ? 'সব লেখা' : 'Back to Blog'}
+            </Link>
+            {otherLangHref && (
+              <Link href={otherLangHref} className="text-blue-300 hover:text-white text-sm underline" lang={isBnArticle ? 'en' : 'bn'}>
+                {isBnArticle ? 'Read in English' : 'বাংলায় পড়ুন'}
+              </Link>
+            )}
+          </div>
           <div className="flex items-center gap-2 mb-4">
             <span className="text-xs font-semibold bg-primary-blue px-3 py-1 rounded-full">{post.category}</span>
             <span className="text-blue-400 text-sm">{post.date}</span>
-            <span className="text-blue-400 text-sm">· {post.readTime} min read</span>
+            <span className="text-blue-400 text-sm">· {post.readTime} {isBnArticle ? 'মিনিটের লেখা' : 'min read'}</span>
           </div>
           <h1 className={`text-3xl md:text-4xl font-extrabold leading-tight ${language === 'bn' ? 'font-bangla' : ''}`}>
             {post.title}
@@ -50,8 +68,8 @@ export default function BlogPostClient({ post }: { post: Post }) {
           />
 
           <div className="mt-12 pt-8 border-t border-border-color">
-            <Link href="/blog" className="inline-flex items-center gap-2 text-primary-blue font-semibold hover:underline">
-              <ArrowLeft size={16} /> All Blog Posts
+            <Link href={blogHref} className="inline-flex items-center gap-2 text-primary-blue font-semibold hover:underline">
+              <ArrowLeft size={16} /> {isBnArticle ? 'সব লেখা' : 'All Blog Posts'}
             </Link>
           </div>
         </div>

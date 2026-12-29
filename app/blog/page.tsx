@@ -1,15 +1,16 @@
 import Link from 'next/link'
 
 const posts = [
+  { slug: 'bangladesh-ai-readiness-2026', title: 'Bangladesh in the 2026 AI Readiness Index', category: 'Policy', date: '2026-12-29', readTime: '4 min read', desc: 'Oxford Insights 2026: 42.47 out of 100, rank 91 of 196. Strong online services, weak follow-through.' },
   { slug: 'bangladesh-ai-readiness-47', title: 'Bangladesh AI Readiness: 47.12 out of 100', category: 'Policy', date: '2026-03-22', readTime: '8 min read', desc: 'Oxford Insights 2024 ranked Bangladesh 80th of 188 countries. What the score means and what must change.' },
-  { slug: 'why-ai-is-not-magic', title: 'Why AI is Not Magic', category: 'Opinion', date: '2026-03-20', readTime: '6 min read', desc: 'AI is a force multiplier. Bangladesh 65M youth are the real asset.' },
+  { slug: 'why-ai-is-not-magic', title: 'Why AI is Not Magic', category: 'Opinion', date: '2026-03-20', readTime: '6 min read', desc: 'AI is a force multiplier. Young people are the real asset.' },
   { slug: 'ai-bangla-language-guide', title: 'AI in Bangla: A Complete Guide', category: 'AI Explained', date: '2026-03-27', readTime: '7 min read', desc: 'Step-by-step guide to using AI in Bangla. No English required.' },
-  { slug: 'economic-impact-analysis', title: 'The Economic Impact of AI on Bangladesh', category: 'Economy', date: '2026-03-25', readTime: '9 min read', desc: 'Six economic multipliers that could transform Bangladesh GDP.' },
-  { slug: 'what-singapore-teaches-us', title: 'What Singapore Teaches Us About AI', category: 'Global', date: '2026-03-15', readTime: '7 min read', desc: 'Singapore ranked number 2 globally. What Bangladesh can replicate.' },
-  { slug: 'bangla-nlp-sovereign-stack', title: 'Building a Sovereign Bangla AI Stack', category: 'Bangla AI', date: '2026-03-10', readTime: '8 min read', desc: 'BLP-2025 produced 69 NLP papers. Here is what Bangladesh needs to build next.' },
-  { slug: 'youth-and-ai-jobs', title: 'Bangladesh Youth and the AI Jobs Revolution', category: 'Economy', date: '2026-03-05', readTime: '7 min read', desc: 'KOICA 13M AI workforce training. Four tracks. New job categories.' },
+  { slug: 'economic-impact-analysis', title: 'The Economic Impact of AI on Bangladesh', category: 'Economy', date: '2026-03-25', readTime: '9 min read', desc: 'What is known, and what is still only an estimate.' },
+  { slug: 'what-singapore-teaches-us', title: 'What Singapore Teaches Us About AI', category: 'Global', date: '2026-03-15', readTime: '7 min read', desc: 'Singapore ranked 2nd of 188 in the 2024 index. What Bangladesh can adapt.' },
+  { slug: 'bangla-nlp-sovereign-stack', title: 'Building a Sovereign Bangla AI Stack', category: 'Bangla AI', date: '2026-03-10', readTime: '8 min read', desc: 'What Bangladesh needs to build so AI works well in Bangla.' },
+  { slug: 'youth-and-ai-jobs', title: 'Bangladesh Youth and the AI Jobs Revolution', category: 'Economy', date: '2026-03-05', readTime: '7 min read', desc: 'Which jobs may shrink, which may grow, and which skills matter.' },
   { slug: 'population-asset-not-problem', title: 'Population Is Our Asset Not Our Problem', category: 'Opinion', date: '2026-03-26', readTime: '6 min read', desc: '170M people is Bangladesh greatest AI advantage.' },
-  { slug: 'sovereign-ai-infrastructure-why-it-matters', title: 'Why Sovereign AI Infrastructure Matters', category: 'Policy', date: '2026-03-24', readTime: '8 min read', desc: '40-80M annual foreign AI subscription outflow. Build once vs pay forever.' },
+  { slug: 'sovereign-ai-infrastructure-why-it-matters', title: 'Why Sovereign AI Infrastructure Matters', category: 'Policy', date: '2026-03-24', readTime: '8 min read', desc: 'Compute, data and models: what the country should own, and why.' },
 ]
 
 const CATEGORY_COLORS: Record<string, string> = {
@@ -25,7 +26,10 @@ export default function BlogPage() {
   return (
     <main className="max-w-6xl mx-auto px-4 py-16">
       <h1 className="text-4xl font-bold text-text-primary mb-4">Blog and Analysis</h1>
-      <p className="text-lg text-text-secondary mb-12">Independent analysis on AI policy, technology, and society in Bangladesh.</p>
+      <p className="text-lg text-text-secondary mb-4">Independent analysis on AI policy, technology, and society in Bangladesh.</p>
+      <p className="mb-12">
+        <Link href="/bn/blog/" lang="bn" className="text-primary-blue hover:underline font-bangla">বাংলায় পড়ুন</Link>
+      </p>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {posts.map((post) => (
           <Link
