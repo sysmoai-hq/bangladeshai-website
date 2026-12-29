@@ -12,7 +12,6 @@ Bangladesh is at a critical juncture in the AI revolution. With a readiness scor
 ## Key Points
 
 - Bangladesh has a young, connected population of 170 million
-- 65 million internet users under the age of 35
 - 67 critical requirements are missing from our AI ecosystem
 - Strategic investment now could position Bangladesh as a regional AI leader by 2035
 
@@ -35,14 +34,14 @@ const fallbackPosts: Record<string, { title: string; category: string; date: str
     category: 'Analysis',
     date: '2026-03-22',
     readTime: '8',
-    excerpt: "Breaking down Bangladesh's 2026 AI Readiness Score and what it means for the nation.",
+    excerpt: "Breaking down Bangladesh's 2024 AI Readiness Score and what it means for the nation.",
   },
   'economic-impact-analysis': {
-    title: 'The Economic Impact of AI on Bangladesh: A $150 Billion Opportunity',
+    title: 'The Economic Impact of AI on Bangladesh: Opportunity, Risk and What We Do Not Know',
     category: 'Economics',
     date: '2026-03-25',
     readTime: '10',
-    excerpt: "How strategic AI adoption could add $150 billion to Bangladesh's GDP by 2035.",
+    excerpt: 'Six ways AI could affect the economy, and which figures are still only estimates.',
   },
   'what-singapore-teaches-us': {
     title: 'What Singapore Teaches Bangladesh About AI Strategy',
@@ -59,7 +58,7 @@ const fallbackPosts: Record<string, { title: string; category: string; date: str
     excerpt: 'Building a sovereign Bangla AI stack — why it matters and how to do it.',
   },
   'youth-and-ai-jobs': {
-    title: "Bangladesh's 65 Million Young People and the AI Job Market",
+    title: "Bangladesh's Young People and the AI Job Market",
     category: 'Employment',
     date: '2026-03-05',
     readTime: '6',
