@@ -33,7 +33,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.bangladeshai.or
 export const metadata: Metadata = {
   title: 'Bangladesh AI — Independent AI Policy Research | BangladeshAI.org',
   description:
-    "Independent AI policy research for Bangladesh's 170 million people. Score 47.12/100. Rank 80 of 188 countries. Evidence-based, non-partisan, bilingual.",
+    "Independent AI policy research for Bangladesh's 170 million people. Oxford Insights 2024 score 47.12/100, rank 80 of 188. Evidence-based, non-partisan, bilingual.",
   metadataBase: new URL(siteUrl),
   icons: {
     icon: '/favicon.svg',
@@ -60,7 +60,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@bangladeshai',
     images: [`${siteUrl}/opengraph-image`],
   },
 }
@@ -72,11 +71,8 @@ const organizationJsonLd = {
   url: siteUrl,
   logo: `${siteUrl}/favicon.svg`,
   description:
-    "Bangladesh's independent AI policy research platform. AI Readiness Score: 47.12/100.",
-  sameAs: [
-    'https://twitter.com/bangladeshai',
-    'https://linkedin.com/company/bangladeshai',
-  ],
+    "Bangladesh's independent AI policy research platform. Oxford Insights 2024 AI readiness score: 47.12/100.",
+  sameAs: ['https://github.com/bangladeshai'],
   contactPoint: {
     '@type': 'ContactPoint',
     email: 'research@bangladeshai.org',

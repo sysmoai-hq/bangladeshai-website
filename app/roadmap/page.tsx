@@ -242,14 +242,14 @@ const PHASES = [
         title: 'Sovereign Bangla AI Stack — Full Suite Complete',
         titleBn: 'সার্বভৌম বাংলা এআই স্ট্যাক — সম্পূর্ণ সিস্টেম',
         institution: 'BAIRI',
-        detail: 'BanglaBERT 2.0, BanglaSTT, BanglaTTS, BanglaOCR, BanglaGPT all released and maintained. 230 million Bangla speakers globally benefit. Bangla is a first-class AI language.',
+        detail: 'BanglaBERT 2.0, BanglaSTT, BanglaTTS, BanglaOCR, BanglaGPT all released and maintained. About 274 million Bangla speakers globally benefit. Bangla is a first-class AI language.',
         metric: 'All 5 components released; 95%+ benchmark performance; adopted by Indian West Bengal for government services',
       },
       {
         title: 'ICT Exports Including AI: $5B+',
         titleBn: 'এআই সহ আইসিটি রপ্তানি: $৫ বিলিয়ন+',
         institution: 'ICT Division + BASIS + MoC',
-        detail: 'From $1.4B (2025) to $5B+. AI-specific exports: $500M+. Bangladesh AI products exported to Myanmar, Nepal, Cambodia, sub-Saharan Africa.',
+        detail: 'From $724.6M (FY2024-25) to $5B+. AI-specific exports: $500M+. Bangladesh AI products exported to Myanmar, Nepal, Cambodia, sub-Saharan Africa.',
         metric: '$5B ICT exports; $500M AI-specific; 10+ Bangladesh AI product exports in foreign markets',
       },
       {

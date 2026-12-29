@@ -4,13 +4,13 @@ const papers = [
   { slug: 'ai-readiness', title: 'Bangladesh AI Readiness Assessment 2026', category: 'Assessment', readTime: '20 min read', desc: '92 requirements across 15 domains. Score 47.12 out of 100. Rank 80 of 188 countries.' },
   { slug: 'global-benchmarks', title: 'Global AI Benchmarks 65 Plus Countries', category: 'Global', readTime: '15 min read', desc: 'How Bangladesh compares to 65+ nations. Oxford Insights methodology and cluster analysis.' },
   { slug: 'economic-impact', title: 'Economic Impact of AI Adoption in Bangladesh', category: 'Economics', readTime: '18 min read', desc: 'Six economic multipliers: NBR tax AI, ghost beneficiaries, SME productivity.' },
-  { slug: 'ministry-use-cases', title: 'Ministry by Ministry AI Use Cases', category: 'Policy', readTime: '25 min read', desc: 'AI applications across all 20 ministries with realistic ROI estimates.' },
-  { slug: 'policy-regulation', title: 'AI Policy and Regulatory Framework', category: 'Policy', readTime: '16 min read', desc: 'AI Policy V2.0, Data Protection Ordinance, and 3 additional ordinances needed.' },
-  { slug: 'national-strategy', title: 'National AI Strategy 12 Pillars', category: 'Strategy', readTime: '22 min read', desc: '7-year strategy with funded mandates and measurable KPIs.' },
+  { slug: 'ministry-use-cases', title: 'Ministry by Ministry AI Use Cases', category: 'Policy', readTime: '25 min read', desc: 'Possible AI uses in 20 ministries, with checked public data and our own estimates labelled.' },
+  { slug: 'policy-regulation', title: 'AI Policy and Regulatory Framework', category: 'Policy', readTime: '16 min read', desc: 'What the law covers today, what is still a draft, and what we propose.' },
+  { slug: 'national-strategy', title: 'National AI Strategy 12 Pillars', category: 'Strategy', readTime: '22 min read', desc: 'An independent 7-year proposal with targets and rough costs.' },
   { slug: 'anti-corruption', title: 'Anti-Corruption AI 4-Layer Framework', category: 'Governance', readTime: '19 min read', desc: 'AI to detect corruption in procurement, land registry, tax, social protection.' },
-  { slug: 'bangla-nlp', title: 'Bangla AI and Sovereign NLP Stack', category: 'Technology', readTime: '17 min read', desc: 'Bangla LLM, OCR, STT, TTS. BLP-2025: 69 NLP papers, 8 at ACL 2025.' },
-  { slug: 'workforce-education', title: 'Workforce and Education AI Reskilling', category: 'Education', readTime: '14 min read', desc: 'Four-track reskilling for 65M young workforce. KOICA 96M program analysis.' },
-  { slug: 'risk-management', title: 'Risk Management and Non-Negotiables', category: 'Risk', readTime: '16 min read', desc: '10 AI failure modes. 17 KPIs for national monitoring. Non-negotiable safeguards.' },
+  { slug: 'bangla-nlp', title: 'Bangla AI and Sovereign NLP Stack', category: 'Technology', readTime: '17 min read', desc: 'Bangla LLM, OCR, speech-to-text, text-to-speech and dialects.' },
+  { slug: 'workforce-education', title: 'Workforce and Education AI Reskilling', category: 'Education', readTime: '14 min read', desc: 'Four levels of AI skills training, and which jobs may change first.' },
+  { slug: 'risk-management', title: 'Risk Management and Non-Negotiables', category: 'Risk', readTime: '16 min read', desc: 'Eight AI risks for Bangladesh, red lines, and proposed safeguards.' },
 ]
 
 const CATEGORY_COLORS: Record<string, string> = {

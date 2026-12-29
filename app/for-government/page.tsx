@@ -105,10 +105,10 @@ export default function ForGovernmentPage() {
       <section className="bg-bg-surface py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <h2 className={`text-2xl font-bold text-text-primary mb-3 text-center ${font}`}>
-            {b('Smart Bangladesh 2041: Five AI Pillars', 'স্মার্ট বাংলাদেশ ২০৪১: পাঁচটি AI স্তম্ভ')}
+            {b('Where AI Can Help: Five Areas of Government', 'AI কোথায় কাজে লাগতে পারে: সরকারের পাঁচটি ক্ষেত্র')}
           </h2>
           <p className={`text-text-secondary text-center mb-10 max-w-2xl mx-auto text-sm ${font}`}>
-            {b('Bangladesh\'s Smart Bangladesh Vision 2041 requires AI to be embedded in all five pillars of national development.', 'বাংলাদেশের স্মার্ট বাংলাদেশ ভিশন ২০৪১-এর জন্য জাতীয় উন্নয়নের পাঁচটি স্তম্ভে AI সংযুক্ত করতে হবে।')}
+            {b('A starting map for ministries. The National AI Policy 2026-2030 is still a draft.', 'মন্ত্রণালয়গুলোর জন্য শুরু করার একটি মানচিত্র। জাতীয় AI নীতি ২০২৬-২০৩০ এখনো খসড়া।')}
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             {smartBangladeshPillars.map((pillar, i) => {
@@ -245,8 +245,8 @@ export default function ForGovernmentPage() {
           </h2>
           <p className={`text-text-secondary text-sm leading-relaxed mb-6 ${font}`}>
             {b(
-              'Bangladesh currently spends an estimated $40-80 million annually on foreign AI subscriptions: ChatGPT, Midjourney, GitHub Copilot, and dozens of enterprise AI tools. This money leaves Bangladesh and widens the AI capability gap.',
-              'বাংলাদেশ বর্তমানে বিদেশী AI সাবস্ক্রিপশনে বার্ষিক আনুমানিক $৪০-৮০ মিলিয়ন ব্যয় করে: ChatGPT, Midjourney, GitHub Copilot এবং ডজনখানেক এন্টারপ্রাইজ AI টুল। এই অর্থ বাংলাদেশ ছেড়ে যায় এবং AI সক্ষমতার ব্যবধান বাড়ায়।'
+              'By our own rough estimate, Bangladesh spends $40-80 million a year on foreign AI subscriptions. No official figure is published. This money leaves Bangladesh and widens the AI capability gap.',
+              'আমাদের নিজস্ব মোটা দাগের অনুমানে বাংলাদেশ বিদেশী AI সাবস্ক্রিপশনে বছরে $৪০-৮০ মিলিয়ন ব্যয় করে। সরকারি কোনো হিসাব প্রকাশিত নেই। এই অর্থ বাংলাদেশ ছেড়ে যায় এবং AI সক্ষমতার ব্যবধান বাড়ায়।'
             )}
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
@@ -270,28 +270,28 @@ export default function ForGovernmentPage() {
       <section className="bg-bg-light py-16 px-4">
         <div className="max-w-4xl mx-auto">
           <h2 className={`text-2xl font-bold text-text-primary mb-6 ${font}`}>
-            {b('Pilot ROI: What the Evidence Shows', 'পাইলট ROI: প্রমাণ কী দেখায়')}
+            {b('Pilot Ideas: Illustrative Estimates, Not Measured Results', 'পাইলটের ধারণা: আনুমানিক হিসাব, পরিমাপ করা ফল নয়')}
           </h2>
           <div className="space-y-5">
             <div className="bg-bg-surface rounded-xl p-6 border border-border-color">
               <h3 className={`font-bold text-text-primary mb-2 ${font}`}>{b('NBR Tax Compliance AI Pilot', 'NBR কর সম্মতি AI পাইলট')}</h3>
               <p className={`text-text-secondary text-sm leading-relaxed mb-3 ${font}`}>
                 {b(
-                  '500 high-risk corporate tax cases identified in the first 90-day deployment. Estimated revenue recovery: 50-100x the system cost. Method: Anomaly detection on top 100,000 corporate filers.',
-                  'প্রথম ৯০ দিনের মোতায়েনে ৫০০টি উচ্চ-ঝুঁকির কর্পোরেট কর মামলা চিহ্নিত। আনুমানিক রাজস্ব পুনরুদ্ধার: সিস্টেম খরচের ৫০-১০০ গুণ। পদ্ধতি: শীর্ষ ১,০০,০০০ কর্পোরেট ফাইলারের উপর অসঙ্গতি সনাক্তকরণ।'
+                  'Idea: anomaly detection on corporate tax filings to flag high-risk cases for human review. No deployment is documented here, and no measured recovery figure is claimed.',
+                  'ধারণা: কর্পোরেট কর নথিতে অসঙ্গতি খুঁজে উচ্চ-ঝুঁকির মামলা মানুষের যাচাইয়ের জন্য চিহ্নিত করা। এখানে কোনো মোতায়েনের নথি নেই এবং পরিমাপ করা কোনো ফল দাবি করা হচ্ছে না।'
                 )}
               </p>
-              <span className="inline-block bg-bd-green/10 text-bd-green text-xs font-semibold px-3 py-1 rounded-full">{b('50-100x ROI', '৫০-১০০ গুণ ROI')}</span>
+              <span className="inline-block bg-bd-green/10 text-bd-green text-xs font-semibold px-3 py-1 rounded-full">{b('Idea, not tested', 'ধারণা, পরীক্ষিত নয়')}</span>
             </div>
             <div className="bg-bg-surface rounded-xl p-6 border border-border-color">
               <h3 className={`font-bold text-text-primary mb-2 ${font}`}>{b('Social Protection Beneficiary Verification AI', 'সামাজিক সুরক্ষা সুবিধাভোগী যাচাই AI')}</h3>
               <p className={`text-text-secondary text-sm leading-relaxed mb-3 ${font}`}>
                 {b(
-                  'Pilot in 3 districts identified approximately 15% ghost beneficiaries — recipients who were dead, duplicate-registered, or had moved. Projected savings at national scale: BDT 800 crore+ annually.',
-                  '৩টি জেলায় পাইলট আনুমানিক ১৫% ভূত সুবিধাভোগী চিহ্নিত করেছে — যারা মৃত, দ্বৈত-নিবন্ধিত বা স্থানান্তরিত। জাতীয় পরিসরে প্রাক্কলিত সঞ্চয়: বার্ষিক BDT ৮০০ কোটি+।'
+                  'Idea: match beneficiary lists against death, duplicate and address records, with human review before anyone is removed. No pilot result or savings figure is claimed until a source is verified.',
+                  'ধারণা: সুবিধাভোগীর তালিকা মৃত্যু, দ্বৈত নিবন্ধন ও ঠিকানার নথির সঙ্গে মেলানো; কাউকে বাদ দেওয়ার আগে মানুষের যাচাই। উৎস যাচাই না হওয়া পর্যন্ত কোনো পাইলটের ফল বা সঞ্চয়ের অঙ্ক দাবি করা হচ্ছে না।'
                 )}
               </p>
-              <span className="inline-block bg-primary-blue/10 text-primary-blue text-xs font-semibold px-3 py-1 rounded-full">{b('BDT 800 Cr+ savings', 'BDT ৮০০ কোটি+ সঞ্চয়')}</span>
+              <span className="inline-block bg-primary-blue/10 text-primary-blue text-xs font-semibold px-3 py-1 rounded-full">{b('Idea, not tested', 'ধারণা, পরীক্ষিত নয়')}</span>
             </div>
           </div>
         </div>

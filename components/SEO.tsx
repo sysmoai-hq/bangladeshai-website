@@ -11,7 +11,7 @@ const defaultImage = `${siteUrl}/og-image.png`
 
 export default function SEO({
   title = 'BangladeshAI.org — Independent AI Policy Research',
-  description = 'Bangladesh\'s AI Readiness Score: 47.12/100. Independent AI policy research, education and advocacy for 170 million people.',
+  description = 'Bangladesh\'s AI readiness score (Oxford Insights 2024): 47.12/100. Independent AI policy research, education and advocacy for 170 million people.',
   image = defaultImage,
   url = siteUrl,
   type = 'website',
@@ -36,7 +36,6 @@ export default function SEO({
 
       {/* Twitter Card */}
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:site" content="@bangladeshai" />
       <meta name="twitter:title" content={fullTitle} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={image} />

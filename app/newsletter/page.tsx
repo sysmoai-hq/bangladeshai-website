@@ -19,8 +19,8 @@ const whatYouGet = [
   },
   {
     icon: Shield,
-    en: { title: 'Policy Watch', desc: 'Tracking Bangladesh\'s AI Policy V2.0, Data Protection Ordinance amendments, Smart Bangladesh 2041 updates, and parliamentary discussions on digital governance.' },
-    bn: { title: 'নীতি পর্যবেক্ষণ', desc: 'বাংলাদেশের AI নীতি V2.0, ডেটা সুরক্ষা অধ্যাদেশ সংশোধনী, স্মার্ট বাংলাদেশ ২০৪১ আপডেট এবং ডিজিটাল গভর্ন্যান্সে সংসদীয় আলোচনা ট্র্যাক করা।' },
+    en: { title: 'Policy Watch', desc: 'Tracking Bangladesh\'s AI Policy V2.0, the Personal Data Protection Act 2026, and parliamentary discussions on digital governance.' },
+    bn: { title: 'নীতি পর্যবেক্ষণ', desc: 'বাংলাদেশের AI নীতি V2.0, ব্যক্তিগত তথ্য সুরক্ষা আইন ২০২৬ এবং ডিজিটাল গভর্ন্যান্সে সংসদীয় আলোচনা ট্র্যাক করা।' },
   },
   {
     icon: Clock,
@@ -80,7 +80,7 @@ export default function NewsletterPage() {
       <section className="bg-primary-navy text-white py-20 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-block px-4 py-1 bg-bd-green/20 border border-bd-green/40 rounded-full text-bd-green text-xs font-semibold uppercase tracking-wider mb-6">
-            {b('Weekly · Free · Bilingual', 'সাপ্তাহিক · বিনামূল্যে · দ্বিভাষিক')}
+            {b('Planned · Free · Bilingual', 'পরিকল্পিত · বিনামূল্যে · দ্বিভাষিক')}
           </div>
           <h1 className={`text-4xl md:text-5xl font-extrabold mb-6 ${font}`}>
             {b('Bangladesh AI Briefing', 'বাংলাদেশ AI ব্রিফিং')}

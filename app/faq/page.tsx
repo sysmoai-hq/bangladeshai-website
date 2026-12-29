@@ -121,11 +121,11 @@ const GROUPS: { titleEn: string; titleBn: string; items: { en: FaqItem; bn: FaqI
       {
         en: {
           q: 'What is sovereign AI infrastructure?',
-          a: "Sovereign AI means Bangladesh owns its AI compute, data, and models — rather than depending entirely on foreign cloud services. This reduces the estimated $40–80M annual subscription outflow and ensures Bangladeshi citizen data stays in Bangladesh.",
+          a: "Sovereign AI means Bangladesh owns its AI compute, data, and models — rather than depending entirely on foreign cloud services. This keeps more spending and more citizen data inside the country.",
         },
         bn: {
           q: 'সার্বভৌম এআই অবকাঠামো কী?',
-          a: 'সার্বভৌম এআই মানে বাংলাদেশ তার এআই কম্পিউট, ডেটা এবং মডেলের মালিক — বিদেশী ক্লাউড সেবার উপর সম্পূর্ণ নির্ভর না করে। এটি আনুমানিক $৪০–৮০ মিলিয়ন বার্ষিক সাবস্ক্রিপশন বহিঃপ্রবাহ হ্রাস করে এবং বাংলাদেশি নাগরিকদের ডেটা বাংলাদেশে থাকে তা নিশ্চিত করে।',
+          a: 'সার্বভৌম এআই মানে বাংলাদেশ তার এআই কম্পিউট, ডেটা এবং মডেলের মালিক — বিদেশী ক্লাউড সেবার উপর সম্পূর্ণ নির্ভর না করে। এতে খরচ ও নাগরিকের ডেটার বড় অংশ দেশের ভেতরে থাকে।',
         },
       },
     ],

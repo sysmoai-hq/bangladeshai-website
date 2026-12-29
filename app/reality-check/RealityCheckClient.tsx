@@ -40,12 +40,12 @@ const pillars = [
 
 const comparison = [
   { country: 'Singapore', countryBn: 'সিঙ্গাপুর', score: 84.25 },
+  { country: 'South Korea', countryBn: 'দক্ষিণ কোরিয়া', score: 79.98 },
   { country: 'UAE', countryBn: 'সংযুক্ত আরব আমিরাত', score: 75.66 },
-  { country: 'South Korea', countryBn: 'দক্ষিণ কোরিয়া', score: 75.24 },
+  { country: 'Indonesia', countryBn: 'ইন্দোনেশিয়া', score: 65.85 },
   { country: 'India', countryBn: 'ভারত', score: 62.81 },
   { country: 'Vietnam', countryBn: 'ভিয়েতনাম', score: 61.42 },
-  { country: 'Rwanda', countryBn: 'রুয়ান্ডা', score: 57.07 },
-  { country: 'Indonesia', countryBn: 'ইন্দোনেশিয়া', score: 55.96 },
+  { country: 'Rwanda', countryBn: 'রুয়ান্ডা', score: 51.25 },
   { country: 'Bangladesh', countryBn: 'বাংলাদেশ', score: 47.12, highlight: true },
 ]
 
@@ -93,8 +93,8 @@ const preconditions = [
     n: '04',
     title: 'AI-literate workforce at scale',
     titleBn: 'বড় পরিসরে AI-সাক্ষর কর্মশক্তি',
-    desc: '65M Bangladeshis are under 35 and online. This is our greatest asset — but only if they have AI skills. Current curriculum has near-zero AI content.',
-    descBn: '৬.৫ কোটি বাংলাদেশি ৩৫ বছরের নিচে এবং অনলাইনে। কিন্তু AI দক্ষতা নেই।',
+    desc: 'Half of Bangladesh is younger than 26.3 years (UN estimate for 2026). This is our greatest asset — but only if young people learn AI skills.',
+    descBn: 'বাংলাদেশের অর্ধেক মানুষের বয়স ২৬.৩ বছরের নিচে (জাতিসংঘের ২০২৬ সালের হিসাব)। AI দক্ষতা পেলে এটাই সবচেয়ে বড় সম্পদ।',
   },
   {
     n: '05',
@@ -109,26 +109,26 @@ const signals = [
   {
     icon: '🖥️',
     title: 'NDC GPU Cloud',
-    desc: 'National Data Center launched Bangladesh\'s first GPU cloud infrastructure — a foundational step for domestic AI compute.',
-    descBn: 'জাতীয় ডেটা সেন্টার প্রথম GPU ক্লাউড অবকাঠামো চালু করেছে।',
+    desc: 'In January 2026 the public sector opened its first shared GPU cloud, with more than 20 GPUs for research and small models.',
+    descBn: 'জানুয়ারি ২০২৬-এ সরকারি খাতের প্রথম শেয়ার্ড GPU ক্লাউড চালু হয়েছে, ২০টির বেশি GPU নিয়ে।',
   },
   {
     icon: '🧠',
     title: 'Kagoj.ai',
-    desc: 'Bangladesh\'s first dedicated Bangla language AI startup — proving local NLP capacity exists.',
-    descBn: 'বাংলাদেশের প্রথম ডেডিকেটেড বাংলা ভাষা AI স্টার্টআপ।',
+    desc: 'The ICT Division\'s Bangla AI platform, launched in December 2025 with OCR, speech-to-text and text-to-speech.',
+    descBn: 'ICT বিভাগের বাংলা AI প্ল্যাটফর্ম, ডিসেম্বর ২০২৫-এ চালু। OCR, কথা থেকে লেখা ও লেখা থেকে কথার টুল আছে।',
   },
   {
     icon: '💰',
-    title: 'KOICA $96M Digital Program',
-    desc: 'South Korea\'s $96M commitment to Bangladesh\'s digital transformation — largest single tech investment in years.',
-    descBn: 'দক্ষিণ কোরিয়ার $৯৬ মিলিয়ন ডিজিটাল রূপান্তর বিনিয়োগ।',
+    title: 'KOICA grants',
+    desc: 'In December 2025 South Korea announced $96M across five projects. $13M of it is for AI skills, still awaiting government approval in June 2026.',
+    descBn: 'ডিসেম্বর ২০২৫-এ দক্ষিণ কোরিয়া পাঁচ প্রকল্পে $৯৬ মিলিয়ন ঘোষণা করে। এর $১৩ মিলিয়ন AI দক্ষতার জন্য, জুন ২০২৬-এ অনুমোদনের অপেক্ষায় ছিল।',
   },
   {
     icon: '📄',
-    title: 'BLP-2025: 69 NLP Papers',
-    desc: 'The Bangladesh Language Processing workshop produced 69 research papers — showing academic momentum in Bangla AI.',
-    descBn: 'BLP-2025 ওয়ার্কশপে ৬৯টি NLP গবেষণা পত্র — বাংলা AI-তে একাডেমিক গতি।',
+    title: 'BLP-2025 workshop',
+    desc: 'The Second Workshop on Bangla Language Processing, an international event, lists 68 papers in its proceedings.',
+    descBn: 'বাংলা ভাষা প্রসেসিংয়ের দ্বিতীয় আন্তর্জাতিক ওয়ার্কশপ, কার্যবিবরণীতে ৬৮টি লেখা।',
   },
 ]
 
@@ -178,6 +178,14 @@ export default function RealityCheckClient() {
             <a href="https://oxfordinsights.com/ai-readiness/ai-readiness-index/" target="_blank" rel="noopener noreferrer" className="text-blue-300 hover:underline">Oxford Insights GGAI 2024</a>
           </p>
 
+          {/* Newer edition notice: the framework changed in 2025, so the scores are not a trend */}
+          <p className={`text-sm text-amber-200 max-w-2xl mx-auto mt-3 mb-8 ${isBn ? 'font-bangla' : ''}`}>
+            {bn(
+              'A newer edition exists. Oxford Insights 2026 gives Bangladesh 42.47/100, rank 91 of 196. The method was redesigned in 2025, so that figure cannot be read as a fall from 47.12. The analysis below uses the 2024 edition.',
+              'নতুন সংস্করণ প্রকাশিত হয়েছে। অক্সফোর্ড ইনসাইটস ২০২৬ সূচকে বাংলাদেশের স্কোর ৪২.৪৭/১০০, ১৯৬ দেশের মধ্যে ৯১তম। ২০২৫ সালে মাপার পদ্ধতি বদলেছে, তাই একে ৪৭.১২ থেকে পতন বলা যায় না। নিচের বিশ্লেষণ ২০২৪ সংস্করণের।'
+            )}
+          </p>
+
           {/* Big Score */}
           <div className="inline-flex flex-col items-center bg-white/5 border border-white/10 rounded-2xl px-12 py-8">
             <div className="text-7xl md:text-8xl font-extrabold text-white leading-none">
@@ -188,7 +196,7 @@ export default function RealityCheckClient() {
               {bn('AI Readiness Score', 'AI প্রস্তুতি স্কোর')}
             </div>
             <div className={`text-xs text-green-200/50 mt-1 ${isBn ? 'font-bangla' : ''}`}>
-              {bn('Rank 80 of 188 countries', '১৮৮ দেশের মধ্যে ৮০তম')}
+              {bn('Rank 80 of 188 countries (2024 edition)', '১৮৮ দেশের মধ্যে ৮০তম (২০২৪ সংস্করণ)')}
             </div>
           </div>
         </div>
@@ -317,7 +325,7 @@ export default function RealityCheckClient() {
             </div>
           </div>
           <p className={`text-xs text-text-secondary mt-3 ${isBn ? 'font-bangla' : ''}`}>
-            {bn('Gap to India-level (62.81): 15.69 points. Gap to Rwanda (57.07): 9.95 points.', 'ভারতের স্তরে (৬২.৮১) পৌঁছাতে ব্যবধান: ১৫.৬৯ পয়েন্ট। রুয়ান্ডার (৫৭.০৭) থেকে ব্যবধান: ৯.৯৫ পয়েন্ট।')}
+            {bn('Gap to India-level (62.81): 15.69 points. Gap to Rwanda (51.25): 4.13 points.', 'ভারতের স্তরে (৬২.৮১) পৌঁছাতে ব্যবধান: ১৫.৬৯ পয়েন্ট। রুয়ান্ডার (৫১.২৫) থেকে ব্যবধান: ৪.১৩ পয়েন্ট।')}
           </p>
         </div>
       </section>
@@ -476,19 +484,19 @@ export default function RealityCheckClient() {
             {bn('7-Year National Target', '৭ বছরের জাতীয় লক্ষ্য')}
           </div>
           <h2 className={`text-2xl md:text-3xl font-extrabold text-white mb-4 ${isBn ? 'font-bangla' : ''}`}>
-            {bn('Reach 65+ by 2033 — India-Level Today', '২০৩৩ সালের মধ্যে ৬৫+ স্কোর — আজকের ভারতের স্তর')}
+            {bn('Reach 65+ by 2033 — Above India in 2024', '২০৩৩ সালের মধ্যে ৬৫+ স্কোর — ২০২৪-এর ভারতের ওপরে')}
           </h2>
           <p className={`text-green-100/70 max-w-2xl mx-auto mb-8 text-sm ${isBn ? 'font-bangla' : ''}`}>
             {bn(
-              'India is at 62.81 today. Bangladesh needs to close an 18-point gap in 7 years. That requires sustained policy action, private investment, and public education — simultaneously.',
-              'ভারত আজ ৬২.৮১ স্কোরে আছে। বাংলাদেশকে ৭ বছরে ১৮ পয়েন্টের ব্যবধান কমাতে হবে। এর জন্য দরকার টেকসই নীতি পদক্ষেপ, বেসরকারি বিনিয়োগ এবং জনশিক্ষা — একই সাথে।'
+              'India scored 62.81 in the 2024 index. Bangladesh needs to close an 18-point gap in 7 years. That requires sustained policy action, private investment, and public education — simultaneously.',
+              '২০২৪ সূচকে ভারতের স্কোর ৬২.৮১। বাংলাদেশকে ৭ বছরে ১৮ পয়েন্টের ব্যবধান কমাতে হবে। এর জন্য দরকার টেকসই নীতি পদক্ষেপ, বেসরকারি বিনিয়োগ এবং জনশিক্ষা — একই সাথে।'
             )}
           </p>
 
           {/* Progress tracker */}
           <div className="grid grid-cols-3 gap-4 max-w-sm mx-auto mb-8">
             {[
-              { year: '2026', score: '47.12', label: bn('Today', 'আজ') },
+              { year: '2024', score: '47.12', label: bn('2024 index', '২০২৪ সূচক') },
               { year: '2029', score: '55+', label: bn('Midpoint', 'মধ্যবিন্দু') },
               { year: '2033', score: '65+', label: bn('Target', 'লক্ষ্য') },
             ].map((m) => (

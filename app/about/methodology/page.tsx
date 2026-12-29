@@ -90,7 +90,7 @@ const primarySources = [
   { name: 'OECD AI Policy Observatory', url: 'https://oecd.ai', en: 'Framework for AI governance assessment and policy recommendations.', bn: 'AI গভর্ন্যান্স মূল্যায়ন এবং নীতি সুপারিশের কাঠামো।' },
   { name: 'World Bank World Development Indicators', url: 'https://databank.worldbank.org/source/world-development-indicators', en: 'GDP data, digital infrastructure metrics, education indicators.', bn: 'জিডিপি ডেটা, ডিজিটাল অবকাঠামো মেট্রিক্স, শিক্ষা সূচক।' },
   { name: 'ITU Digital Development Dashboard', url: 'https://www.itu.int/en/ITU-D/Statistics/Pages/stat/default.aspx', en: 'Internet penetration, mobile connectivity, and ICT access data.', bn: 'ইন্টারনেট প্রবেশ, মোবাইল সংযোগ এবং ICT অ্যাক্সেস ডেটা।' },
-  { name: 'Bangladesh ICT Division Policy Documents', url: 'https://ictd.gov.bd', en: 'Smart Bangladesh Vision 2041, Digital Bangladesh policy documents, AI policy drafts.', bn: 'স্মার্ট বাংলাদেশ ভিশন ২০৪১, ডিজিটাল বাংলাদেশ নীতি নথি, AI নীতি খসড়া।' },
+  { name: 'Bangladesh ICT Division Policy Documents', url: 'https://ictd.gov.bd', en: 'National AI Policy 2026-2030 drafts and earlier digital policy documents.', bn: 'জাতীয় AI নীতি ২০২৬-২০৩০-এর খসড়া ও আগের ডিজিটাল নীতি নথি।' },
   { name: 'McKinsey Global Institute', url: 'https://www.mckinsey.com/mgi', en: 'Automation probability models and future of work research used for workforce displacement projections.', bn: 'কর্মশক্তি বাস্তুচ্যুতির প্রজেকশনের জন্য ব্যবহৃত অটোমেশন সম্ভাব্যতা মডেল।' },
 ]
 

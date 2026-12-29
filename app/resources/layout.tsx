@@ -1,14 +1,14 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Free AI Policy Downloads | BangladeshAI.org',
-  description: 'Free download: AI Readiness Brief 2026, Executive Brief EN+BN, Cost of Inaction Memo. CC BY 4.0 licence. Cite freely.',
+  title: 'AI Policy Reading for Bangladesh | BangladeshAI.org',
+  description: 'Free online reading: AI readiness, executive brief and cost-of-delay analysis for Bangladesh. Working drafts; PDF editions are not yet verified.',
   openGraph: {
-    title: 'Free AI Policy Downloads | BangladeshAI.org',
-    description: 'Free download: AI Readiness Brief 2026, Executive Brief EN+BN, Cost of Inaction Memo. CC BY 4.0 licence. Cite freely.',
+    title: 'AI Policy Reading for Bangladesh | BangladeshAI.org',
+    description: 'Free online reading: AI readiness, executive brief and cost-of-delay analysis for Bangladesh. Working drafts; PDF editions are not yet verified.',
     url: 'https://www.bangladeshai.org/resources',
     siteName: 'BangladeshAI.org',
-    images: [{ url: `/api/og?title=${encodeURIComponent('Free AI Policy Downloads')}` }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630 }],
   },
   twitter: { card: 'summary_large_image' },
 }
