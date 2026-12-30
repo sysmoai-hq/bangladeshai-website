@@ -1,4 +1,22 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.bangladeshai.org'
+const title = 'AI in Bangladesh: Analysis and Plain Guides | BangladeshAI.org'
+const description = 'Articles on AI in Bangladesh: the readiness index, jobs, Bangla AI tools, and how to use AI in Bangla. Free to read in English and Bangla.'
+const images = [{ url: `${siteUrl}/opengraph-image`, width: 1200, height: 630 }]
+
+export const metadata: Metadata = {
+  title,
+  description,
+  alternates: {
+    canonical: `${siteUrl}/blog/`,
+    languages: { en: `${siteUrl}/blog/`, bn: `${siteUrl}/bn/blog/` },
+    types: { 'application/rss+xml': `${siteUrl}/feed.xml` },
+  },
+  openGraph: { title, description, url: `${siteUrl}/blog/`, siteName: 'BangladeshAI.org', images },
+  twitter: { card: 'summary_large_image', title, description, images },
+}
 
 const posts = [
   { slug: 'bangladesh-ai-readiness-2026', title: 'Bangladesh in the 2026 AI Readiness Index', category: 'Policy', date: '2026-12-29', readTime: '4 min read', desc: 'Oxford Insights 2026: 42.47 out of 100, rank 91 of 196. Strong online services, weak follow-through.' },

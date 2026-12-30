@@ -1,4 +1,22 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
+
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.bangladeshai.org'
+const title = 'AI Research on Bangladesh: 10 Working Drafts | BangladeshAI.org'
+const description = 'Ten free working drafts on AI in Bangladesh: readiness, economy, policy, jobs, Bangla language tools and risks. Not peer reviewed.'
+const images = [{ url: `${siteUrl}/opengraph-image`, width: 1200, height: 630 }]
+
+export const metadata: Metadata = {
+  title,
+  description,
+  alternates: {
+    canonical: `${siteUrl}/research/`,
+    languages: { en: `${siteUrl}/research/`, bn: `${siteUrl}/bn/research/` },
+    types: { 'application/rss+xml': `${siteUrl}/feed.xml` },
+  },
+  openGraph: { title, description, url: `${siteUrl}/research/`, siteName: 'BangladeshAI.org', images },
+  twitter: { card: 'summary_large_image', title, description, images },
+}
 
 const papers = [
   { slug: 'ai-readiness', title: 'Bangladesh AI Readiness Assessment 2026', category: 'Assessment', readTime: '20 min read', desc: '92 requirements across 15 domains. Score 47.12 out of 100. Rank 80 of 188 countries.' },
